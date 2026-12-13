@@ -1,0 +1,3 @@
+Oxigraph 0.5.14 (JavaScript/WebAssembly build, files web.js and web_bg.wasm), copied unchanged from the npm package "oxigraph".
+Licence: MIT OR Apache-2.0. Source: https://github.com/oxigraph/oxigraph
+Used by the Query page to run SPARQL over rdf/kgdse.ttl in the browser.

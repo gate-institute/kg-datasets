@@ -6,6 +6,7 @@ the w3id.org/kgdse redirects resolve. _site/ is not committed: GitHub Actions bu
 
 Usage: python scripts/build_site.py [path/to/kgdse.ttl]
 """
+import io
 import collections as C
 import json
 import os
@@ -146,7 +147,7 @@ meta = {'version': one(URIRef(BASE), OWL.versionInfo), 'built': one(URIRef(BASE)
         'reports_assessed': len(all_reports), 'included': len(included), 'excluded': len(all_reports) - len(included),
         'studies': len({local(g.value(r, KD.study)) for r in included}), 'records': len(records),
         'datasets': sum(1 for x in datasets if x['records'] > 0), 'variants': sum(len(v) for v in variants.values()),
-        'described': sum(1 for x in datasets if 'desc' in x), 'categories': len(categories), 'subtasks': len({x['sub'] for x in records})}
+        'described': sum(1 for x in datasets if 'desc' in x), 'categories': len(categories), 'subtasks': len({x['sub'] for x in records}), 'triples': len(g)}
 site = {'meta': meta, 'categories': categories, 'facets': facets,
         'roles': [[roles[r][0], roles[r][1]] for r in sorted(roles, key=lambda r: ROLE_ORDER.index(roles[r][0]) if roles[r][0] in ROLE_ORDER else 99)],
         'datasets': datasets, 'records': records, 'reports': reports}
@@ -156,6 +157,14 @@ if os.path.isdir(OUT):
     shutil.rmtree(OUT)
 shutil.copytree(os.path.join(TOP, 'site'), OUT)
 open(os.path.join(OUT, '.nojekyll'), 'w').close()
+# Stamp asset links with a content hash so browsers load the new files after each release.
+import hashlib
+_idx = os.path.join(OUT, 'index.html')
+_html = io.open(_idx, encoding='utf-8').read()
+for _f in ('style.css', 'app.js'):
+    _h = hashlib.sha256(open(os.path.join(OUT, _f), 'rb').read()).hexdigest()[:10]
+    _html = _html.replace('"' + _f + '"', '"' + _f + '?v=' + _h + '"')
+io.open(_idx, 'w', encoding='utf-8', newline='\n').write(_html)
 os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
 json.dump(site, open(os.path.join(OUT, 'data', 'site.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 os.makedirs(os.path.join(OUT, 'rdf'), exist_ok=True)
@@ -163,4 +172,5 @@ shutil.copy2(TTL, os.path.join(OUT, 'rdf', 'kgdse.ttl'))
 g.serialize(os.path.join(OUT, 'rdf', 'kgdse.nt'), format='nt', encoding='utf-8')
 for f in ('kgdse-vocab.ttl', 'kgdse-shapes.ttl'):
     shutil.copy2(os.path.join(TOP, 'model', f), os.path.join(OUT, 'rdf', f))
+shutil.copytree(os.path.join(TOP, 'queries'), os.path.join(OUT, 'queries'))  # competency queries for the Query page
 print('built _site/ |', meta)

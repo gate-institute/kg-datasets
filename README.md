@@ -29,7 +29,8 @@ kgdse.ttl              the graph
 model/                 kgdse-vocab.ttl (the kd: vocabulary), kgdse-shapes.ttl (SHACL), competency_questions.txt
 queries/               cq1.rq ... cq8.rq, the competency queries
 scripts/               validate.py, run_queries.py, build_site.py, export.py
-site/                  website source (plain HTML, CSS and JavaScript; no external libraries or tracking)
+site/                  website source (plain HTML, CSS and JavaScript; no tracking; the Query page runs SPARQL
+                       in the browser with Oxigraph, vendored in site/vendor/oxigraph/, MIT OR Apache-2.0)
 .github/workflows/     pages.yml: validates the graph and publishes the website on every push to main
 ```
 
@@ -62,7 +63,7 @@ Report errors or propose records through GitHub issues. Details: `MAINTENANCE.md
 
 ## Licence
 
-Data (graph, vocabulary, shapes, queries, exports): CC BY 4.0. Code (`scripts/`, `site/`): MIT. Dataset samples
+Data (graph, vocabulary, shapes, queries, exports): CC BY 4.0. Code (`scripts/`, `site/`): MIT, except `site/vendor/oxigraph/` (Oxigraph, MIT OR Apache-2.0). Dataset samples
 quote one item per dataset under that dataset's own licence, recorded with each sample; where the terms forbid
 copying, no sample is given.
 
