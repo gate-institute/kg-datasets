@@ -399,7 +399,7 @@ function about() {
       <li>Records were identified with ResearchRabbit (keyword searches and related-paper discovery), plus whole proceedings volumes when a record was a chapter</li>
       <li>No title or abstract screening: all ${fmt(m.reports_assessed)} retrieved reports were assessed in full text</li>
       <li>Included: a study that documents the use of a dataset and has a knowledge graph component (${fmt(m.included)} reports); ${fmt(m.excluded)} excluded with a reason</li>
-      <li>Single reviewer with AI-assisted extraction; subtask codes checked by a blind recoding of 100 records</li></ul></div>
+      <li>Subtask codes checked by a blind recoding of 100 records</li></ul></div>
   </div>
   <h2>Limits</h2>
   <p>The corpus reflects how it was assembled: the search phrases cover some categories better than others, and screening whole proceedings volumes weights it
