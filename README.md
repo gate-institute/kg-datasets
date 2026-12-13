@@ -58,7 +58,7 @@ Or load `kgdse.ttl` into any SPARQL store and run the queries in `queries/`.
 ## Maintenance
 
 Hosted and maintained by the GATE Institute (Sofia University) for at least five years, with a yearly release.
-Report errors or propose records through GitHub issues. Details: `MAINTENANCE.md`; changes per release:
+Report errors or suggest a study or dataset through GitHub issues (two forms: Correction, Suggest a study or dataset). Details: `MAINTENANCE.md`; changes per release:
 `CHANGELOG.md`.
 
 ## Licence

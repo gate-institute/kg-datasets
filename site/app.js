@@ -406,8 +406,11 @@ function about() {
   towards ESWC, ISWC and CCKS. Statements describe this corpus of ${fmt(m.studies)} studies, not knowledge graph research as a whole.
   Where a record names several datasets, its role, version and limitation fields belong to the record and may concern only some of them.</p>
   <h2>Corrections and contributions</h2>
-  <p>Found an error or a missing study? <a href="${GH}/issues/new?template=correction.md">Open an issue</a> with the record or dataset identifier and the page of the paper that shows it.
-  Accepted changes appear in the next release. The GATE Institute (Sofia University) maintains KG-DSE, with a release planned each year.</p>
+  <p>Found an error? <a href="${GH}/issues/new?template=correction.md">Report it</a> with the record or dataset identifier and the page of the paper that shows it.</p>
+  <p>Know a study that uses a dataset for a knowledge graph task? <a href="${GH}/issues/new?template=suggest-study.yml">Suggest it</a>, with the datasets it uses and the pages that show the use.
+  A dataset is added only through a study that uses it. Suggestions are reviewed against the same inclusion rules as the systematic search and added in the next release,
+  marked as community submissions so they stay separate from the records found by the search.</p>
+  <p> The GATE Institute (Sofia University) maintains KG-DSE, with a release planned each year.</p>
   <h2>People</h2>
   <p>Boniface Chukwuemeka Godwin and Petar Tomov, GATE Institute, Sofia University.</p>
   ${citeBox('', '')}`;

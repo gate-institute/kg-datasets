@@ -1,0 +1,66 @@
+name: Suggest a study or dataset
+description: Propose a study that uses a dataset for a knowledge graph task, so its dataset use can be added to KG-DSE
+title: "[suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        KG-DSE records how datasets are **used in published studies**, each use with the page that shows it.
+        So a suggestion names a study and where in it the dataset is used; a dataset on its own cannot be added.
+
+        Suggestions are reviewed against the same inclusion rules as the systematic search: the study has a
+        knowledge graph component and documents the use of at least one dataset. Accepted suggestions are added
+        in the next yearly release and marked as community submissions, so they stay separate from the
+        records found by the systematic search.
+  - type: input
+    id: study
+    attributes:
+      label: Study
+      description: Full citation, or title and year.
+      placeholder: "Author, A., Author, B.: Title. Venue (2025)"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: DOI or link to the study
+      placeholder: "https://doi.org/..."
+    validations:
+      required: true
+  - type: textarea
+    id: datasets
+    attributes:
+      label: Datasets used
+      description: One per line. If a dataset is already in KG-DSE, give its identifier (e.g. KGD-0001).
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: How each dataset is used
+      description: The task, and the role of the dataset (introduced, training, testing, analysis, source, application, pre-training or validation).
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where the use is documented
+      description: Section, table or figure and page number in the study, for each dataset.
+      placeholder: "Sec. 5.1 and Table 2, p. 8"
+    validations:
+      required: true
+  - type: textarea
+    id: release
+    attributes:
+      label: Dataset release (optional)
+      description: For a dataset new to KG-DSE, where it can be obtained and under which licence, if known.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: The study is published (journal, conference, workshop or preprint) and I gave a link to it.
+          required: true
+        - label: I gave the page where each dataset use appears.
+          required: true
