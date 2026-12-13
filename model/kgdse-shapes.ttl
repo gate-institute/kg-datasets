@@ -21,7 +21,6 @@ ks:RecordShape a sh:NodeShape ;
   sh:property [ sh:path kd:documentedUse ; sh:minCount 1 ] ;
   sh:property [ sh:path kd:recordStatus ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "active" "superseded" ) ] ;
   sh:property [ sh:path kd:pageConvention ; sh:maxCount 1 ; sh:in ( "printed page" "PDF page" ) ] ;
-  sh:property [ sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:class prov:Agent ] ;
   # active records carry the full coding; superseded records (duplicate merge) point to their replacement
   sh:or ( ks:SupersededRecordShape ks:ActiveCodingShape ) .
 
@@ -58,9 +57,9 @@ ks:DatasetShape a sh:NodeShape ;
   sh:property [ sh:path dcterms:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^(KGD-[0-9]{4}|KGV-[0-9]{3})$" ] ;
   sh:property [ sh:path kd:resourceKind ; sh:maxCount 1 ;
                 sh:pattern "^(Task benchmark|Knowledge graph|Ontology or vocabulary|Text corpus|Recommendation dataset|Other)" ] ;
-  sh:property [ sh:path kd:creationMethod ; sh:maxCount 1 ; sh:pattern "^(Manual|Automatic|Hybrid|Not reported|not reported|unknown)" ] ;
+  sh:property [ sh:path kd:creationMethod ; sh:maxCount 1 ; sh:pattern "^(Manual|Automatic|Hybrid|Other|Not reported|not reported|unknown)" ] ;
   sh:property [ sh:path kd:humanVerification ; sh:maxCount 1 ;
-                sh:pattern "^(Human verified|Not human verified|Not reported|not reported|not applicable|unknown)" ] ;
+                sh:pattern "^(Human verified|Not human verified|Not reported|not reported|not applicable|unknown|not checked)" ] ;
   sh:property [ sh:path kd:accessStatus ; sh:maxCount 1 ;
                 sh:pattern "^(Public|Restricted / On request|Not publicly released|Release not located|Not reported|unknown)" ] ;
   sh:property [ sh:path kd:descriptorEvidence ; sh:class kd:DescriptorEvidence ] ;
@@ -82,7 +81,7 @@ ks:EvidenceShape a sh:NodeShape ;
 
 ks:SampleShape a sh:NodeShape ;
   sh:targetClass kd:Sample ;
-  sh:property [ sh:path kd:reproduce ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^(yes|unclear|not reproduced)" ] ;
+  sh:property [ sh:path kd:reproduce ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^(yes|unclear|not reproduced|not released|no item found)" ] ;
   sh:property [ sh:path kd:descriptorStatus ; sh:minCount 1 ; sh:maxCount 1 ] .
 
 ks:SubtaskShape a sh:NodeShape ;
@@ -97,7 +96,3 @@ ks:ConceptShape a sh:NodeShape ;
   sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ] ;
   sh:property [ sh:path skos:inScheme ; sh:minCount 1 ] .
 
-ks:DecisionShape a sh:NodeShape ;
-  sh:targetClass kd:Decision ;
-  sh:property [ sh:path dcterms:date ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
-  sh:property [ sh:path prov:wasAssociatedWith ; sh:minCount 1 ; sh:class prov:Agent ] .

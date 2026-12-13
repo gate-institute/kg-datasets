@@ -2,7 +2,6 @@
    #dataset/KGD-0001  #record/B01-R001  #subtask/CMP-01  #category/<slug>  #report/<key>  #datasets  #taxonomy  #data */
 'use strict';
 const GH = 'https://github.com/gate-institute/kg-datasets';
-const RAW = 'https://raw.githubusercontent.com/gate-institute/kg-datasets/main/';
 const LABEL = { resource_kind: 'Resource kind', introducing_source: 'Introducing source', derived_from: 'Derived from', input_unit: 'Input unit',
   input_type: 'Input type', output_unit: 'Output unit', output_type: 'Output type', input_source: 'Input source', target_source: 'Target source',
   creation_method: 'Creation method', human_verification: 'Human verification', size: 'Size', access_status: 'Access status', licence: 'Licence' };
@@ -43,7 +42,7 @@ function overview() {
   exact place in the published literature where the use is documented. It was built through a systematic mapping study.</p>
   <div class="stats">
     ${[[m.records, 'dataset-use records'], [m.studies, 'included studies'], [m.datasets, 'datasets'], [m.described, 'datasets described in depth'],
-       [m.categories, 'research categories'], [m.subtasks, 'subtasks'], [m.reports_assessed, 'reports assessed'], [m.decisions, 'logged decisions']]
+       [m.categories, 'research categories'], [m.subtasks, 'subtasks'], [m.reports_assessed, 'reports assessed']]
       .map(([n, l]) => `<div class="stat"><b>${fmt(n)}</b><span>${l}</span></div>`).join('')}
   </div>
   <h2>Most used datasets</h2>
@@ -108,8 +107,8 @@ function dataset(id) {
     if (s) {
       h += `<h2>Sample</h2><div class="card">` + (s.sample_input ? `<p><b>Input</b></p><pre>${esc(s.sample_input)}</pre>
         ${s.sample_output && s.sample_output !== 'not applicable' ? `<p><b>Output</b></p><pre>${esc(s.sample_output)}</pre>` : ''}`
-        : `<p>No sample reproduced (${esc(s.status)}).${s.official_example_url ? ' Official example: ' + url(s.official_example_url) : ''}</p>`) +
-        `<p class="quote">${esc(s.selection)}. Source: ${esc(s.source_label)}${s.source_url ? ', ' + url(s.source_url) : ''}. Licence: ${esc(s.licence)}.</p></div>`;
+        : `<p>No sample: ${s.reproduce === 'not released' ? 'the data is not released.' : s.reproduce === 'not reproduced' ? 'the licence does not allow copying.' : 'no item could be reproduced.'}${s.official_example_url ? ' Official example: ' + url(s.official_example_url) : ''}</p>`) +
+        (s.sample_input ? `<p class="quote">${s.selection ? esc(s.selection) + '. ' : ''}Source: ${esc(s.source_label)}${s.source_url ? ', ' + url(s.source_url) : ''}. Licence: ${esc(s.licence)}.</p>` : '') + `</div>`;
     }
   } else {
     h += `<p class="muted">Descriptors: ${esc(d.status)}.</p>`;
@@ -189,12 +188,12 @@ function subtask(id) {
 
 function dataPage() {
   view.innerHTML = `<h1>Data and queries</h1>
-  <p>The full graph and every input are in the <a href="${GH}">GitHub repository</a> (data CC BY 4.0, code MIT).</p>
+  <p>The graph <code>kgdse.ttl</code> is the single source of this resource; this website is built from it.
+  It is kept in the <a href="${GH}">GitHub repository</a> (data CC BY 4.0, code MIT).</p>
   <ul>
-    <li><a href="${RAW}data/kgdse.ttl">kgdse.ttl</a> (Turtle) and <a href="${RAW}data/kgdse.nt">kgdse.nt</a> (N-Triples)</li>
-    <li><a href="${RAW}model/kgdse-vocab.ttl">Vocabulary</a> (<code>https://w3id.org/kgdse/vocab#</code>) and <a href="${RAW}model/kgdse-shapes.ttl">SHACL shapes</a></li>
-    <li>CSV: <a href="${RAW}data/csv/evidence.csv">records</a>, <a href="${RAW}data/csv/reports.csv">reports</a>, <a href="${RAW}data/csv/datasets.csv">datasets</a>,
-      <a href="${RAW}data/csv/dataset_links.csv">dataset links</a></li>
+    <li><a href="rdf/kgdse.ttl">kgdse.ttl</a> (Turtle) and <a href="rdf/kgdse.nt">kgdse.nt</a> (N-Triples)</li>
+    <li><a href="rdf/kgdse-vocab.ttl">Vocabulary</a> (<code>https://w3id.org/kgdse/vocab#</code>) and <a href="rdf/kgdse-shapes.ttl">SHACL shapes</a></li>
+    <li>CSV exports (records, datasets, reports): attached to each <a href="${GH}/releases">release</a></li>
     <li>Competency queries: <a href="${GH}/tree/main/queries">queries/</a></li>
   </ul>
   <h2>Example query</h2><p>Datasets used for link prediction (subtask CMP-01), by number of studies:</p>

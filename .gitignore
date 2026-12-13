@@ -1,0 +1,4 @@
+# Generated from kgdse.ttl; never committed
+_site/
+dist/
+__pycache__/

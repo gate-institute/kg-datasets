@@ -1,53 +1,71 @@
-# KG-DSE: dataset use in knowledge graph research
+# KG-DSE: A Traceable Evidence Graph of Dataset Use in Knowledge Graph Research
 
-A traceable evidence graph that links knowledge graph (KG) research categories, tasks and subtasks to the
-datasets used for them, and every link to its location in the published literature. It was built through a
-systematic mapping study (Kitchenham and Charters guidelines; PRISMA 2020 reporting).
+KG-DSE links knowledge graph (KG) research categories, tasks and subtasks to the datasets used for them, and
+every link to the page of the paper that documents it. It was built through a systematic mapping study.
 
-**Browse:** https://gate-institute.github.io/kg-datasets/ (datasets, taxonomy, every record with its evidence location).
+- Website: https://gate-institute.github.io/kg-datasets/
+- Persistent identifier: https://w3id.org/kgdse
+- DOI (version 0.1.0, Zenodo): https://doi.org/10.5281/zenodo.25082575
+- Licence: data CC BY 4.0 (`LICENSE`), code MIT (`LICENSE-CODE`)
 
-**Status:** version 0.1.0 (pre-release, 14 Nov 2026). Persistent identifier https://w3id.org/kgdse (forwards to the website; RDF clients get the graph); DOI to follow (Zenodo).
-
-## What is in it
 | | |
 |---|---|
-| Reports assessed in full text | 1,085 (869 included, 216 excluded with reason) |
-| Unique included studies | 867 |
-| Dataset-use records (active) | 1,690, each with section/table/page of the evidence |
-| Datasets | 1,203 canonical datasets + 50 variants |
+| Reports assessed in full text | 1,085 (869 included, 216 excluded) |
+| Unique studies | 867 |
+| Dataset-use records | 1,690 active, each with its evidence location |
+| Datasets | 1,203 canonical datasets and 50 variants |
 | Taxonomy | 15 research categories, 70 subtasks in use, 12 facets, 11 domains |
-| Dataset descriptors | 72 most-used datasets (5+ records): kind, source, input/output, creation, verification, size, access, licence, one real sample; every value with source and quote |
-| Graph | 73,056 triples (SKOS, DCAT, PROV-O, Dublin Core); SHACL-validated |
+| Dataset descriptors | all 1,203 datasets: 14 fields each with its source, one sample item where the licence allows |
+| Graph | 167,331 triples (SKOS, DCAT, PROV-O, Dublin Core), SHACL-validated |
 
-All screening, extraction and coding decisions were made by a single reviewer (B. C. Godwin), with AI-assisted
-extraction; every decision is logged in the graph (`kd:Decision`) and in `data/json/master.json`.
+## One source
 
-## Files
-- `data/kgdse.ttl`, `data/kgdse.nt`: the graph (Turtle, N-Triples).
-- `model/kgdse-vocab.ttl`: the `kd:` vocabulary (https://w3id.org/kgdse/vocab#); `model/kgdse-shapes.ttl`: SHACL shapes.
-- `queries/cq1.rq` ... `cq8.rq`: competency queries (questions in `model/competency_questions.txt`), first results in `queries/results_summary.txt`.
-- `data/csv/`: evidence records, reports, peripheral records, datasets (with descriptors and samples), dataset links, variants.
-- `data/json/`: the build inputs (`master.json`, `registry.json`).
-- `scripts/`: `build_rdf.py` (JSON -> RDF), `validate.py` (SHACL + count checks), `competency_queries.py`, `build_site.py` (website data).
-- `docs/`: the website (GitHub Pages; plain HTML, CSS and JavaScript, no external libraries or tracking).
+`kgdse.ttl` is the single source of this resource. Everything else is generated from it and is not
+committed: the website (built by GitHub Actions on every push) and the N-Triples and CSV exports (attached to
+each release).
 
-## Quick start
+```
+kgdse.ttl              the graph
+model/                 kgdse-vocab.ttl (the kd: vocabulary), kgdse-shapes.ttl (SHACL), competency_questions.txt
+queries/               cq1.rq ... cq8.rq, the competency queries
+scripts/               validate.py, run_queries.py, build_site.py, export.py
+site/                  website source (plain HTML, CSS and JavaScript; no external libraries or tracking)
+.github/workflows/     pages.yml: validates the graph and publishes the website on every push to main
+```
+
+The website also serves the graph for machines: `rdf/kgdse.ttl`, `rdf/kgdse.nt`, `rdf/kgdse-vocab.ttl` and
+`rdf/kgdse-shapes.ttl`; `https://w3id.org/kgdse` returns them by content negotiation.
+
+## Use
+
 ```bash
 pip install rdflib pyshacl
-python scripts/build_rdf.py          # rebuild data/kgdse.ttl from data/json
-python scripts/validate.py           # SHACL and count checks
-python scripts/competency_queries.py # run CQ1-CQ8
+python scripts/validate.py      # SHACL validation and headline counts
+python scripts/run_queries.py   # run the competency queries
+python scripts/build_site.py    # build the website into _site/
+python scripts/export.py        # write dist/kgdse.nt and dist/*.csv
 ```
-Or load `data/kgdse.ttl` into any SPARQL store and run the queries in `queries/`.
+
+Or load `kgdse.ttl` into any SPARQL store and run the queries in `queries/`.
 
 ## Identifiers
+
 `https://w3id.org/kgdse/record/B01-R001` (records), `.../dataset/KGD-0001` (datasets), `.../variant/KGV-001`,
-`.../report/B01-S04`, `.../study/B01-S04`, `.../subtask/CMP-01`, `.../category/<slug>`, `.../decision/<n>`.
+`.../report/B01-S04`, `.../study/B01-S04`, `.../subtask/CMP-01`, `.../category/<slug>`. The vocabulary is
+`https://w3id.org/kgdse/vocab#`.
+
+## Maintenance
+
+Hosted and maintained by the GATE Institute (Sofia University) for at least five years, with a yearly release.
+Report errors or propose records through GitHub issues. Details: `MAINTENANCE.md`; changes per release:
+`CHANGELOG.md`.
 
 ## Licence
-Data (graph, vocabulary, shapes, queries, CSV, JSON): CC BY 4.0. Code (`scripts/`): MIT. Dataset samples quote
-one item per dataset under that dataset's own licence, recorded with each sample; where the terms forbid copying,
-no sample is given.
+
+Data (graph, vocabulary, shapes, queries, exports): CC BY 4.0. Code (`scripts/`, `site/`): MIT. Dataset samples
+quote one item per dataset under that dataset's own licence, recorded with each sample; where the terms forbid
+copying, no sample is given.
 
 ## Citation
+
 See `CITATION.cff`. Paper: Godwin and Tomov, ESWC 2027 Resources Track (submitted).

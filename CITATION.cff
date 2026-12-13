@@ -1,15 +1,24 @@
 cff-version: 1.2.0
 message: "If you use this resource, please cite it as below."
-title: "KG-DSE: a traceable evidence graph of dataset use in knowledge graph research"
+type: dataset
+title: "KG-DSE: A Traceable Evidence Graph of Dataset Use in Knowledge Graph Research"
+abstract: "A knowledge graph that links knowledge graph research categories, tasks and subtasks to the datasets used for them, and every link to the page of the paper that documents it. Built through a systematic mapping study of 1,085 reports (869 included, 867 unique studies): 1,690 dataset-use records, 1,203 datasets with descriptors, 15 research categories and 70 subtasks."
 version: 0.1.0
-date-released: 2026-11-21
+doi: 10.5281/zenodo.25082575
+date-released: 2026-12-15
 license: CC-BY-4.0
 repository-code: "https://github.com/gate-institute/kg-datasets"
 url: "https://w3id.org/kgdse"
+keywords:
+  - knowledge graphs
+  - datasets
+  - benchmarks
+  - systematic mapping study
+  - research resources
 authors:
   - family-names: Godwin
     given-names: Boniface Chukwuemeka
-    affiliation: "Carnegie Mellon University"
+    affiliation: "GATE Institute, Sofia University"
   - family-names: Tomov
     given-names: Petar
     affiliation: "GATE Institute, Sofia University"

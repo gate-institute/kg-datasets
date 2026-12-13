@@ -15,11 +15,6 @@ kd:DatasetUseRecord a owl:Class ;
     rdfs:comment "One documented use of one or more datasets in one included study, with its location in the report."@en ;
     rdfs:subClassOf prov:Entity .
 
-kd:Decision a owl:Class ;
-    rdfs:label "Review decision"@en ;
-    rdfs:comment "A logged decision of the reviewer that changed coding or data."@en ;
-    rdfs:subClassOf prov:Activity .
-
 kd:DescriptorEvidence a owl:Class ;
     rdfs:label "Descriptor evidence"@en ;
     rdfs:comment "Source and quote supporting one descriptor value of a dataset."@en .
@@ -94,16 +89,9 @@ kd:datasetVersionText a owl:DatatypeProperty ;
     rdfs:label "dataset version text"@en ;
     rdfs:comment "Dataset, version and size as stated in the source."@en .
 
-kd:decidedBy a owl:ObjectProperty ;
-    rdfs:label "decided by"@en ;
-    rdfs:comment "Agent who decided."@en .
-
 kd:decision a owl:DatatypeProperty ;
-    rdfs:label "screening decision"@en ;
+    rdfs:label "screening outcome"@en ;
     rdfs:comment "Include or Exclude."@en .
-
-kd:decisionGroup a owl:DatatypeProperty ;
-    rdfs:label "decision group"@en .
 
 kd:derivedFromNote a owl:DatatypeProperty ;
     rdfs:label "derived from (note)"@en ;
@@ -192,10 +180,7 @@ kd:officialExampleURL a owl:DatatypeProperty ;
 
 kd:originalCategory a owl:ObjectProperty ;
     rdfs:label "original category"@en ;
-    rdfs:comment "Category before a logged category move."@en .
-
-kd:outcome a owl:DatatypeProperty ;
-    rdfs:label "outcome"@en .
+    rdfs:comment "Category before reclassification."@en .
 
 kd:outputType a owl:DatatypeProperty ;
     rdfs:label "output type"@en .
@@ -207,9 +192,6 @@ kd:pageConvention a owl:DatatypeProperty ;
     rdfs:label "page convention"@en ;
     rdfs:comment "Whether pages are printed or PDF pages."@en .
 
-kd:proposal a owl:DatatypeProperty ;
-    rdfs:label "proposal"@en .
-
 kd:publicationStatus a owl:DatatypeProperty ;
     rdfs:label "publication status"@en ;
     rdfs:comment "Published, preprint only, ..."@en .
@@ -220,7 +202,7 @@ kd:quote a owl:DatatypeProperty ;
 
 kd:reason a owl:DatatypeProperty ;
     rdfs:label "reason"@en ;
-    rdfs:comment "Reason for the screening decision."@en .
+    rdfs:comment "Reason for the screening outcome."@en .
 
 kd:recordCount a owl:DatatypeProperty ;
     rdfs:label "record count"@en ;
