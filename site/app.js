@@ -420,8 +420,8 @@ const CQS = [['cq1', 'Datasets used for a subtask, with studies and evidence'], 
 let STORE = null, storeLoading = null;
 function queryPage() {
   view.innerHTML = `<h1>Query the graph</h1>
-  <p class="muted">Run SPARQL over the whole graph in your browser. The first run downloads the graph (about 12 MB) and a query engine
-  (<a href="https://github.com/oxigraph/oxigraph">Oxigraph</a>, about 4 MB); nothing is sent to a server.</p>
+  <p class="muted">Run SPARQL over the whole graph in your browser. The first run downloads the compressed graph and a query engine
+  (<a href="https://github.com/oxigraph/oxigraph">Oxigraph</a>), under 4 MB in all; nothing is sent to a server.</p>
   <div class="controls"><select id="ex" aria-label="Example query"><option value="">Load an example...</option>${CQS.map(([k, t]) => `<option value="${k}">${k.toUpperCase()}: ${esc(t)}</option>`).join('')}</select></div>
   <textarea id="sq" spellcheck="false" aria-label="SPARQL query">PREFIX kd: <https://w3id.org/kgdse/vocab#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -445,7 +445,12 @@ SELECT ?dataset (COUNT(DISTINCT ?study) AS ?studies) WHERE {
         el('st').textContent = 'Loading the query engine and the graph...';
         storeLoading = storeLoading || (async () => {
           const ox = await import('./vendor/oxigraph/web.js'); await ox.default();
-          const ttl = await (await fetch('rdf/kgdse.ttl')).text();
+          let ttl;
+          try {  // compressed copy first (about 1 MB), plain Turtle as fallback
+            const gz = await fetch('rdf/kgdse.ttl.gz');
+            if (!gz.ok || typeof DecompressionStream === 'undefined') throw new Error('no gzip');
+            ttl = await new Response(gz.body.pipeThrough(new DecompressionStream('gzip'))).text();
+          } catch (e) { ttl = await (await fetch('rdf/kgdse.ttl')).text(); }
           const st = new ox.Store(); st.load(ttl, { format: 'text/turtle', base_iri: W3 }); return st;
         })();
         STORE = await storeLoading;

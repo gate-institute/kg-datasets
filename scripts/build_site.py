@@ -169,6 +169,9 @@ os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
 json.dump(site, open(os.path.join(OUT, 'data', 'site.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 os.makedirs(os.path.join(OUT, 'rdf'), exist_ok=True)
 shutil.copy2(TTL, os.path.join(OUT, 'rdf', 'kgdse.ttl'))
+import gzip  # compressed copy for the Query page (GitHub Pages does not compress Turtle)
+with open(TTL, 'rb') as _src, open(os.path.join(OUT, 'rdf', 'kgdse.ttl.gz'), 'wb') as _raw, gzip.GzipFile(fileobj=_raw, mode='wb', compresslevel=9, mtime=0) as _dst:
+    shutil.copyfileobj(_src, _dst)
 g.serialize(os.path.join(OUT, 'rdf', 'kgdse.nt'), format='nt', encoding='utf-8')
 for f in ('kgdse-vocab.ttl', 'kgdse-shapes.ttl'):
     shutil.copy2(os.path.join(TOP, 'model', f), os.path.join(OUT, 'rdf', f))
