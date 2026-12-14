@@ -1,0 +1,712 @@
+rr_row,title,year,doi,status,decision,report_key,report_iri
+1,Domain-specific knowledge graphs: A survey,2021,10.1016/J.JNCA.2021.103076,reviewed,Exclude,B07-H05,https://w3id.org/kgdse/report/B07-H05
+2,"Healthcare Knowledge Graph Construction: State-of-the-art, open issues, and opportunities",2022,10.48550/ARXIV.2207.03771,reviewed,Exclude,B23-AA18,https://w3id.org/kgdse/report/B23-AA18
+3,"Healthcare knowledge graph construction: A systematic review of the state-of-the-art, open issues, and opportunities",2023,10.1186/S40537-023-00774-9,reviewed,Exclude,B07-H09,https://w3id.org/kgdse/report/B07-H09
+4,A systematic literature review of knowledge graph construction and application in education,2024,10.1016/J.HELIYON.2024.E25383,reviewed,Exclude,B06-G18,https://w3id.org/kgdse/report/B06-G18
+5,Open-domain Factoid Question Answering via Knowledge Graph Search,2016,10.18653/V1/W16-0104,reviewed,Include,B18-V15,https://w3id.org/kgdse/report/B18-V15
+6,Question Answering Over Knowledge Graphs: A Case Study in Tourism,2022,10.1109/ACCESS.2022.3187178,reviewed,Include,B24-AB14,https://w3id.org/kgdse/report/B24-AB14
+7,Benchmarking Neural Embeddings for Link Prediction in Knowledge Graphs Under Semantic and Structural Changes,2021,10.2139/SSRN.3769876,reviewed,Include,B01-S25,https://w3id.org/kgdse/report/B01-S25
+8,Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey,2023,10.48550/ARXIV.2311.07914,reviewed,Exclude,B06-G24,https://w3id.org/kgdse/report/B06-G24
+9,AISecKG: Knowledge Graph Dataset for Cybersecurity Education,2023,(missing DOI),reviewed,Include,B20-X02,https://w3id.org/kgdse/report/B20-X02
+10,Arabic Knowledge Graph Construction: A close look in the present and into the future,2022,10.1016/J.JKSUCI.2022.04.007,reviewed,Exclude,B09-L03,https://w3id.org/kgdse/report/B09-L03
+11,Knowledge graphs for domain-specific teaching and learning - a systematic review of the construction models and evaluation methods,2025,10.55214/2576-8484.V9I8.9644,reviewed,Exclude,B07-H21,https://w3id.org/kgdse/report/B07-H21
+12,Realistic Re-evaluation of Knowledge Graph Completion Methods: An Experimental Study,2020,10.1145/3318464.3380599,reviewed,Include,B02-B01,https://w3id.org/kgdse/report/B02-B01
+13,Ontology-grounded knowledge graphs for mitigating hallucinations in large language models for clinical question answering,2026,10.1016/J.JBI.2026.104993,reviewed,Include,B24-AB09,https://w3id.org/kgdse/report/B24-AB09
+14,MIRA-KG: Multimodal knowledge graph question answering via instruction guidance and hierarchical slot tokenization,2026,10.1016/J.INS.2026.124160,reviewed,Include,B19-W20,https://w3id.org/kgdse/report/B19-W20
+15,Development of Knowledge Graph for University Courses Management,2020,10.5815/IJEME.2020.02.01,reviewed,Include,B03-C14,https://w3id.org/kgdse/report/B03-C14
+16,A Survey of Knowledge Graph–Based Semantic Representations for Medical Text Analysis,2026,10.1109/ICSMACS68968.2026.11628567,reviewed,Exclude,B05-F17,https://w3id.org/kgdse/report/B05-F17
+17,Accurate Text-Enhanced Knowledge Graph Representation Learning,2018,10.18653/V1/N18-1068,reviewed,Include,B03-C05,https://w3id.org/kgdse/report/B03-C05
+18,An automatic construction and intelligent retrieval method for knowledge graph for machining process specifications,2025,10.1080/0951192X.2025.2544546,not retrieved (full text could not be found),,,
+19,"Temporal Knowledge Graph Completion: A Survey of Models, Benchmarks, and Methodological Perspectives",2026,10.1007/978-981-92-2885-0_21,not retrieved (full text could not be found),,,
+20,Inductive Knowledge Graph Completion with GNNs and Rules: An Analysis,2024,10.63317/532HYYDRE84Z,reviewed,Include,B12-O16,https://w3id.org/kgdse/report/B12-O16
+21,AriGraph: Learning Knowledge Graph World Models with Episodic Memory for LLM Agents,2024,10.48550/ARXIV.2407.04363,reviewed,Include,B03-C08,https://w3id.org/kgdse/report/B03-C08
+22,Constructing an Adaptive Multimodal Knowledge Graph for Personalized Chinese Language Education,2025,10.1109/CEII67787.2025.00016,reviewed,Exclude,B23-AA05,https://w3id.org/kgdse/report/B23-AA05
+23,A Survey on Graph Neural Networks for Knowledge Graph Completion,2020,(missing DOI),reviewed,Exclude,B06-G02,https://w3id.org/kgdse/report/B06-G02
+24,BeamQA: Multi-hop Knowledge Graph Question Answering with Sequence-to-Sequence Prediction and Beam Search,2023,10.1145/3539618.3591698,reviewed,Include,B16-T09,https://w3id.org/kgdse/report/B16-T09
+25,Towards a Knowledge Graph for Science,2018,10.1145/3227609.3227689,reviewed,Exclude,B24-AB25,https://w3id.org/kgdse/report/B24-AB25
+26,A Framework for Question Answering on Knowledge Graphs Using Large Language Models,2025,10.1007/978-3-031-78952-6_20,reviewed,Exclude,B15-E24-20,https://w3id.org/kgdse/report/B15-E24-20
+27,Domain-specific SQL generation with LLMs: A hybrid framework combining knowledge graphs and retrieval-augmentation,2026,10.1016/J.AEI.2026.104560,reviewed,Include,B03-C16,https://w3id.org/kgdse/report/B03-C16
+28,Automated Process Knowledge Graph Construction from BPMN Models,2022,10.1007/978-3-031-12423-5_3,not retrieved (full text could not be found),,,
+29,A Knowledge Graph for Industry 4.0,2020,10.1007/978-3-030-49461-2_27,not retrieved (full text could not be found),,,
+30,Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering,2023,10.48550/ARXIV.2306.04136,reviewed,Include,B16-T24,https://w3id.org/kgdse/report/B16-T24
+31,Self-attention presents low-dimensional knowledge graph embeddings for link prediction,2022,10.1016/J.KNOSYS.2022.110124,reviewed,Include,B14-Q16,https://w3id.org/kgdse/report/B14-Q16
+32,RoAN: A relation-oriented attention network for temporal knowledge graph completion,2023,10.1016/J.ENGAPPAI.2023.106308,reviewed,Include,B20-X19,https://w3id.org/kgdse/report/B20-X19
+33,A Survey on Knowledge Graph Construction from Multi-Source Heterogeneous Data,2025,10.1109/AIBDF67964.2025.11440788,reviewed,Exclude,B06-G20,https://w3id.org/kgdse/report/B06-G20
+34,Construction of a knowledge graph for framework material enabled by large language models and its application,2025,10.1038/S41524-025-01540-6,reviewed,Include,B21-Y13,https://w3id.org/kgdse/report/B21-Y13
+35,Time-Aware Complex Question Answering over temporal knowledge graph,2025,10.1016/J.DATAK.2025.102503,reviewed,Include,B20-X30,https://w3id.org/kgdse/report/B20-X30
+36,Relation-aware multimodal knowledge graph learning for drug–drug interaction prediction,2026,10.1038/S41598-026-69025-0,reviewed,Include,B24-AB16,https://w3id.org/kgdse/report/B24-AB16
+37,DBLP-QuAD: A Question Answering Dataset over the DBLP Scholarly Knowledge Graph,2023,10.48550/ARXIV.2303.13351,reviewed,Include,B20-X04,https://w3id.org/kgdse/report/B20-X04
+38,A2N: Attending to Neighbors for Knowledge Graph Inference,2019,10.18653/V1/P19-1431,reviewed,Include,B03-C03,https://w3id.org/kgdse/report/B03-C03
+39,Constraint-Based Question Answering with Knowledge Graph,2016,(missing DOI),reviewed,Include,B16-T16,https://w3id.org/kgdse/report/B16-T16
+40,"Domain-Specific Retrieval-Augmented Generation Using Vector Stores, Knowledge Graphs, and Tensor Factorization",2024,10.48550/ARXIV.2410.02721,reviewed,Include,B17-U02,https://w3id.org/kgdse/report/B17-U02
+41,RECON: Relation Extraction using Knowledge Graph Context in a Graph Neural Network,2021,10.1145/3442381.3449917,reviewed,Include,B08-J17,https://w3id.org/kgdse/report/B08-J17
+42,Rule Confidence Aggregation for Knowledge Graph Completion,2024,10.1007/978-3-031-72407-7_4,not retrieved (full text could not be found),,,
+43,Unrestricted multi-hop reasoning network for interpretable question answering over knowledge graph,2022,10.1016/J.KNOSYS.2022.108515,reviewed,Include,B18-V31,https://w3id.org/kgdse/report/B18-V31
+44,Relphormer: Relational Graph Transformer for Knowledge Graph Representation,2022,10.1016/J.NEUCOM.2023.127044,reviewed,Include,B03-C22,https://w3id.org/kgdse/report/B03-C22
+45,CodeKGC: Code Language Model for Generative Knowledge Graph Construction,2023,10.1145/3641850,reviewed,Include,B09-L08,https://w3id.org/kgdse/report/B09-L08
+46,LLM-empowered knowledge graph construction: A survey,2025,10.48550/ARXIV.2510.20345,reviewed,Exclude,B08-J08,https://w3id.org/kgdse/report/B08-J08
+47,Knowledge Graph Embeddings: Open Challenges and Opportunities,2023,10.4230/TGDK.1.1.4,reviewed,Exclude,B13-P01,https://w3id.org/kgdse/report/B13-P01
+48,"A curated, ontology-based, large-scale knowledge graph of artificial intelligence tasks and benchmarks",2021,10.1038/S41597-022-01435-X,reviewed,Include,B01-S06,https://w3id.org/kgdse/report/B01-S06
+49,Knowledge Graphs for Cultural Heritage and Digital Humanities,2023,10.1145/3607542.3617354,reviewed,Exclude,B23-AA27,https://w3id.org/kgdse/report/B23-AA27
+50,Understanding the Performance of Knowledge Graph Embeddings in Drug Discovery,2021,10.1016/J.AILSCI.2022.100036,reviewed,Include,B24-AB28,https://w3id.org/kgdse/report/B24-AB28
+51,Understanding the Performance of Knowledge Graph Embeddings in Drug Discovery.,2021,10.1016/J.AILSCI.2022.100036,duplicate of rr_row 50,,,
+52,Benchmarking Whole Knowledge Graph Embedding Techniques,2023,10.1142/S0218194023500481,not retrieved (full text could not be found),,,
+53,MAKES-QA: A Multi-Agent framework for Knowledge graph construction and Enrichment over Scientific literature for Question Answering,2026,10.1016/J.ESWA.2026.132156,reviewed,Include,B23-AA30,https://w3id.org/kgdse/report/B23-AA30
+54,Deep Bidirectional Language-Knowledge Graph Pretraining,2022,10.52202/068431-2704,reviewed,Include,B03-C13,https://w3id.org/kgdse/report/B03-C13
+55,KGValidator: A Framework for Automatic Validation of Knowledge Graph Construction,2024,10.48550/ARXIV.2404.15923,reviewed,Include,B08-J06,https://w3id.org/kgdse/report/B08-J06
+56,A Survey of Temporal Knowledge Graph Reasoning,2024,10.1109/PRAI62207.2024.10826769,reviewed,Exclude,B05-F18,https://w3id.org/kgdse/report/B05-F18
+57,Query-Driven Multimodal GraphRAG: Dynamic Local Knowledge Graph Construction for Online Reasoning,2025,10.18653/V1/2025.FINDINGS-ACL.1100,reviewed,Include,B20-X17,https://w3id.org/kgdse/report/B20-X17
+58,Cross-Data Knowledge Graph Construction for LLM-enabled Educational Question-Answering System: A~Case~Study~at~HCMUT,2024,10.48550/ARXIV.2404.09296,reviewed,Include,B21-Y14,https://w3id.org/kgdse/report/B21-Y14
+59,REBEL: Relation Extraction By End-to-end Language generation,2021,10.18653/V1/2021.FINDINGS-EMNLP.204,reviewed,Include,B08-J16,https://w3id.org/kgdse/report/B08-J16
+60,KBGAN: Adversarial Learning for Knowledge Graph Embeddings,2018,10.18653/V1/N18-1133,reviewed,Include,B10-M15,https://w3id.org/kgdse/report/B10-M15
+61,Time in a Box,2021,10.1145/3460210.3493566,not retrieved (full text could not be found),,,
+62,Temporal Knowledge Graph Completion: A Survey,2022,10.24963/IJCAI.2023/734,reviewed,Exclude,B08-J21,https://w3id.org/kgdse/report/B08-J21
+63,Explicable recommendation based on knowledge graph,2022,10.1016/J.ESWA.2022.117035,reviewed,Include,B04-D03,https://w3id.org/kgdse/report/B04-D03
+64,A Survey on Temporal Knowledge Graph: Representation Learning and Applications,2024,10.48550/ARXIV.2403.04782,reviewed,Exclude,B06-G10,https://w3id.org/kgdse/report/B06-G10
+65,Knowledge graph representation and reasoning,2021,10.1016/J.NEUCOM.2021.05.101,reviewed,Exclude,B13-P06,https://w3id.org/kgdse/report/B13-P06
+66,Unifying Knowledge Graph Learning and Recommendation: Towards a Better Understanding of User Preferences,2019,10.1145/3308558.3313705,reviewed,Include,B05-F24,https://w3id.org/kgdse/report/B05-F24
+67,Geometry Interaction Knowledge Graph Embeddings,2022,10.48550/ARXIV.2206.12418,reviewed,Include,B12-O05,https://w3id.org/kgdse/report/B12-O05
+68,ReLMKG: reasoning with pre-trained language models and knowledge graphs for complex question answering,2022,10.1007/S10489-022-04123-W,reviewed,Include,B18-V23,https://w3id.org/kgdse/report/B18-V23
+69,Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces,2024,10.1145/3643806,reviewed,Exclude,B07-H11,https://w3id.org/kgdse/report/B07-H11
+70,Spiking neural-like graph convolutional model for temporal knowledge graph completion task,2026,10.1016/J.INS.2026.124050,reviewed,Include,B20-X25,https://w3id.org/kgdse/report/B20-X25
+71,ArCo: the Italian Cultural Heritage Knowledge Graph,2019,10.1007/978-3-030-30796-7_3,reviewed,Include,B02-I19-3,https://w3id.org/kgdse/report/B02-I19-3
+71,ArCo: the Italian Cultural Heritage Knowledge Graph,2019,10.1007/978-3-030-30796-7_3,reviewed,Include,B20-X03,https://w3id.org/kgdse/report/B20-X03
+72,BLINKG: A Benchmark for LLM-Integrated Knowledge Graph Generation,2026,10.48550/ARXIV.2605.19518,reviewed,Include,B01-S09,https://w3id.org/kgdse/report/B01-S09
+73,Multi-hop Question Answering over Knowledge Graphs using Large Language Models,2024,10.48550/ARXIV.2404.19234,reviewed,Include,B17-U31,https://w3id.org/kgdse/report/B17-U31
+74,Benchmark and Best Practices for Biomedical Knowledge Graph Embeddings.,2020,10.18653/V1/2020.BIONLP-1.18,reviewed,Include,B01-S10,https://w3id.org/kgdse/report/B01-S10
+75,Culture knowledge graph construction techniques,2022,10.3233/EFI-220028,not retrieved (full text could not be found),,,
+76,PairRE: Knowledge Graph Embeddings via Paired Relation Vectors,2021,10.18653/V1/2021.ACL-LONG.336,reviewed,Include,B13-P25,https://w3id.org/kgdse/report/B13-P25
+77,"XAI4Wind: A Multimodal Knowledge Graph Database for Explainable Decision
+  Support in Operations & Maintenance of Wind Turbines",2020,10.48550/ARXIV.2012.10489,reviewed,Include,B21-Y31,https://w3id.org/kgdse/report/B21-Y31
+78,What Are the Parameters that Affect the Construction of a Knowledge Graph,2019,10.1007/978-3-030-33246-4_43,reviewed,Include,B09-L34,https://w3id.org/kgdse/report/B09-L34
+79,The GeoLink knowledge graph,2018,10.1080/20964471.2018.1469291,not retrieved (full text could not be found),,,
+80,KnowEdu: A System to Construct Knowledge Graph for Education,2018,10.1109/ACCESS.2018.2839607,not retrieved (full text could not be found),,,
+81,A Practical Framework for Evaluating the Quality of Knowledge Graph,2019,10.1007/978-981-15-1956-7_10,reviewed,Exclude,B01-K19-10,https://w3id.org/kgdse/report/B01-K19-10
+82,AgriKG: An Agricultural Knowledge Graph and Its Applications,2019,10.1007/978-3-030-18590-9_81,not retrieved (full text could not be found),,,
+83,Jointly Non-Sampling Learning for Knowledge Graph Enhanced Recommendation,2020,10.1145/3397271.3401040,reviewed,Include,B04-D09,https://w3id.org/kgdse/report/B04-D09
+84,Knowledge Graph Completion: A Review,2020,10.1109/ACCESS.2020.3030076,not retrieved (full text could not be found),,,
+85,An Overview of Knowledge Graph Reasoning: Key Technologies and Applications,2022,10.3390/JSAN11040078,reviewed,Exclude,B11-N02,https://w3id.org/kgdse/report/B11-N02
+86,Explainable Sparse Knowledge Graph Completion via High-order Graph Reasoning Network,2022,10.48550/ARXIV.2207.07503,reviewed,Include,B11-N28,https://w3id.org/kgdse/report/B11-N28
+87,Reinforcement learning-based distant supervision relation extraction for fault diagnosis knowledge graph construction under industry 4.0,2023,10.1016/J.AEI.2023.101900,reviewed,Include,B09-L28,https://w3id.org/kgdse/report/B09-L28
+88,AutoKG: Efficient Automated Knowledge Graph Generation for Language Models,2023,10.48550/ARXIV.2311.14740,reviewed,Include,B03-C09,https://w3id.org/kgdse/report/B03-C09
+89,"A Survey on Multimodal Knowledge Graphs: Construction, Completion and Applications",2023,10.3390/MATH11081815,reviewed,Exclude,B06-G08,https://w3id.org/kgdse/report/B06-G08
+90,"A Survey on Multimodal Knowledge Graphs: Construction, Completion and Applications",2023,10.3390/MATH11081815,duplicate of rr_row 89,,,
+91,Temporal Knowledge Graph Reasoning Based on Dynamic Fusion Representation Learning,2024,10.1111/EXSY.13758,reviewed,Include,B20-X05,https://w3id.org/kgdse/report/B20-X05
+92,Knowledge Graphs Meet Multi-Modal Learning: A Comprehensive Survey,2024,10.48550/ARXIV.2402.05391,reviewed,Exclude,B07-H16,https://w3id.org/kgdse/report/B07-H16
+93,Continual Multimodal Knowledge Graph Construction,2024,10.48550/ARXIV.2305.08698,reviewed,Include,B18-V03,https://w3id.org/kgdse/report/B18-V03
+94,HoGRN: Explainable Sparse Knowledge Graph Completion via High-Order Graph Reasoning Network,2024,10.1109/TKDE.2024.3422226,reviewed,Include,B12-O11,https://w3id.org/kgdse/report/B12-O11
+95,HDReason: Algorithm-Hardware Codesign for Hyperdimensional Knowledge Graph Reasoning,2024,10.48550/ARXIV.2403.05763,reviewed,Include,B12-O10,https://w3id.org/kgdse/report/B12-O10
+96,Knowledge graph for safety management standards of water conservancy construction engineering,2024,10.1016/J.AUTCON.2024.105873,reviewed,Include,B23-AA23,https://w3id.org/kgdse/report/B23-AA23
+97,"Survey and open problems in privacy-preserving knowledge graph: merging, query, representation, completion, and applications",2024,10.1007/S13042-024-02106-6,reviewed,Exclude,B08-J20,https://w3id.org/kgdse/report/B08-J20
+98,KnowGPT: Knowledge Graph based Prompting for Large Language Models,2024,10.52202/079017-0196,reviewed,Include,B03-C21,https://w3id.org/kgdse/report/B03-C21
+99,GLR: Graph Chain-of-Thought with LoRA Fine-Tuning and Confidence Ranking for Knowledge Graph Completion,2025,10.3390/APP15137282,reviewed,Include,B12-O06,https://w3id.org/kgdse/report/B12-O06
+100,Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs,2025,10.48550/ARXIV.2510.00507,reviewed,Include,B18-V08,https://w3id.org/kgdse/report/B18-V08
+101,Neural Compositional Rule Learning for Knowledge Graph Reasoning,2023,10.48550/ARXIV.2303.03581,reviewed,Include,B10-M21,https://w3id.org/kgdse/report/B10-M21
+102,Neural-Symbolic Methods for Knowledge Graph Reasoning: A Survey,2024,10.1145/3686806,reviewed,Exclude,B08-J14,https://w3id.org/kgdse/report/B08-J14
+103,Generating Graph-like Rules for Knowledge Graph Reasoning via Diffusion Models,2026,10.1145/3770855.3817814,reviewed,Include,B12-O04,https://w3id.org/kgdse/report/B12-O04
+104,Cn-MAKG: China Meteorology and Agriculture Knowledge Graph Construction Based on Semi-structured Data,2018,10.1109/ICIS.2018.8466485,reviewed,Include,B23-AA03,https://w3id.org/kgdse/report/B23-AA03
+105,"A Comprehensive Survey of Knowledge Graph-Based Recommender Systems: Technologies, Development, and Contributions",2021,10.3390/INFO12060232,reviewed,Exclude,B05-F01,https://w3id.org/kgdse/report/B05-F01
+106,"Knowledge Graph Construction: Extraction, Learning, and Evaluation",2025,10.3390/APP15073727,reviewed,Exclude,B09-L21,https://w3id.org/kgdse/report/B09-L21
+107,A Survey of Knowledge Graph Embedding and Their Applications,2021,(missing DOI),reviewed,Exclude,B05-F10,https://w3id.org/kgdse/report/B05-F10
+108,Complex Logical Reasoning over Knowledge Graphs using Large Language Models,2023,10.48550/ARXIV.2305.01157,reviewed,Include,B11-N14,https://w3id.org/kgdse/report/B11-N14
+109,Look before you Hop: Conversational Question Answering over Knowledge Graphs Using Judicious Context Expansion,2019,10.1145/3357384.3358016,reviewed,Include,B17-U28,https://w3id.org/kgdse/report/B17-U28
+110,Incorporating anticipation embedding into reinforcement learning framework for multi-hop knowledge graph question answering,2022,10.1016/J.INS.2022.11.042,reviewed,Include,B17-U15,https://w3id.org/kgdse/report/B17-U15
+111,KGFR: A Foundation Retriever for Generalized Knowledge Graph Question Answering,2025,10.48550/ARXIV.2511.04093,reviewed,Include,B17-U20,https://w3id.org/kgdse/report/B17-U20
+112,Spacecraft Fault Knowledge Graph Completion Based on Knowledge Reasoning,2023,10.1109/ICSMD60522.2023.10490824,reviewed,Include,B14-Q23,https://w3id.org/kgdse/report/B14-Q23
+113,Dynamic Few-Shot Learning for Knowledge Graph Question Answering,2024,10.48550/ARXIV.2407.01409,reviewed,Include,B16-T18,https://w3id.org/kgdse/report/B16-T18
+114,"A Survey on Knowledge Graph Embedding: Approaches, Applications and Benchmarks",2020,10.3390/ELECTRONICS9050750,reviewed,Exclude,B06-G03,https://w3id.org/kgdse/report/B06-G03
+115,MRGAT: Multi-Relational Graph Attention Network for knowledge graph completion,2022,10.1016/J.NEUNET.2022.07.014,reviewed,Include,B13-P18,https://w3id.org/kgdse/report/B13-P18
+116,Question Answering Over Spatio-Temporal Knowledge Graph,2024,10.48550/ARXIV.2402.11542,reviewed,Include,B19-W22,https://w3id.org/kgdse/report/B19-W22
+117,Continual Learning of Knowledge Graph Embeddings,2021,10.1109/LRA.2021.3056071,reviewed,Include,B10-M08,https://w3id.org/kgdse/report/B10-M08
+118,A Knowledge Graph-Augmented Large Language Model Framework for Context-Aware Question-Answering and Intelligent Feedback Generation,2026,10.3390/APP16189003,reviewed,Include,B16-T02,https://w3id.org/kgdse/report/B16-T02
+119,EWEK-QA: Enhanced Web and Efficient Knowledge Graph Retrieval for Citation-based Question Answering Systems,2024,10.48550/ARXIV.2406.10393,reviewed,Include,B17-U06,https://w3id.org/kgdse/report/B17-U06
+120,Dynamic Knowledge Graph based Multi-Event Forecasting,2020,10.1145/3394486.3403209,reviewed,Include,B18-V07,https://w3id.org/kgdse/report/B18-V07
+121,Knowledge graph‐driven data processing for business intelligence,2024,10.1002/WIDM.1529,not retrieved (full text could not be found),,,
+122,Semantic Framework based Query Generation for Temporal Question Answering over Knowledge Graphs,2022,10.48550/ARXIV.2210.04490,reviewed,Include,B19-W24,https://w3id.org/kgdse/report/B19-W24
+123,A Simple But Powerful Graph Encoder for Temporal Knowledge Graph Completion,2024,10.1007/978-3-031-47715-7_49,reviewed,Include,B21-Y06,https://w3id.org/kgdse/report/B21-Y06
+124,Automated Construction of Theme-specific Knowledge Graphs,2024,10.48550/ARXIV.2404.19146,reviewed,Include,B08-J02,https://w3id.org/kgdse/report/B08-J02
+125,A Semi-Supervised Failure Knowledge Graph Construction Method for Decision Support in Operations and Maintenance,2024,10.1109/TII.2023.3299078,reviewed,Include,B09-L01,https://w3id.org/kgdse/report/B09-L01
+126,Enhancing Domain-Specific Knowledge Graph Reasoning via Metapath-Based Large Model Prompt Learning,2025,10.3390/ELECTRONICS14051012,reviewed,Include,B11-N25,https://w3id.org/kgdse/report/B11-N25
+127,SciToolAgent: A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration,2025,10.48550/ARXIV.2507.20280,reviewed,Include,B21-Y26,https://w3id.org/kgdse/report/B21-Y26
+128,Towards Global-Topology Relation Graph for Inductive Knowledge Graph Completion,2025,10.1609/AAAI.V39I11.33260,reviewed,Include,B14-Q26,https://w3id.org/kgdse/report/B14-Q26
+129,Developing a Vietnamese Tourism Question Answering System Using Knowledge Graph and Deep Learning,2021,10.1145/3453651,reviewed,Include,B23-AA10,https://w3id.org/kgdse/report/B23-AA10
+130,Knowledge graph relation reasoning with variational reinforcement network,2023,10.1016/J.INFFUS.2023.101900,reviewed,Include,B13-P05,https://w3id.org/kgdse/report/B13-P05
+131,Knowledge graph based on domain ontology and natural language processing technology for Chinese intangible cultural heritage,2018,10.1016/J.JVLC.2018.06.005,reviewed,Include,B23-AA22,https://w3id.org/kgdse/report/B23-AA22
+132,WorldKG: A World-Scale Geographic Knowledge Graph,2021,10.1145/3459637.3482023,reviewed,Include,B21-Y30,https://w3id.org/kgdse/report/B21-Y30
+133,"Academic Paper Knowledge Graph, the Construction and Application",2022,(missing DOI),reviewed,Include,B21-Y07,https://w3id.org/kgdse/report/B21-Y07
+134,"Specifying Knowledge Graph with Data Graph, Information Graph, Knowledge Graph, and Wisdom Graph",2018,10.4018/IJSI.2018040102,not retrieved (full text could not be found),,,
+135,Simple Knowledge Graph Completion Model Based on Differential Negative Sampling and Prompt Learning,2023,10.3390/INFO14080450,reviewed,Include,B14-Q20,https://w3id.org/kgdse/report/B14-Q20
+136,Knowledge-Enhanced Multimodal Retrieval over Cultural Heritage Knowledge Graphs,2026,10.1007/978-3-032-25159-6_26,reviewed,Include,B22-E26-26,https://w3id.org/kgdse/report/B22-E26-26
+137,GrailQA++: A Challenging Zero-Shot Benchmark for Knowledge Base Question Answering,2023,10.18653/V1/2023.IJCNLP-MAIN.58,reviewed,Include,B01-S23,https://w3id.org/kgdse/report/B01-S23
+138,Replacing Paths with Connection-Biased Attention for Knowledge Graph Completion,2024,10.48550/ARXIV.2410.00876,reviewed,Include,B10-M25,https://w3id.org/kgdse/report/B10-M25
+139,Generalized Translation-Based Embedding of Knowledge Graph,2020,10.1109/TKDE.2019.2893920,reviewed,Include,B12-O03,https://w3id.org/kgdse/report/B12-O03
+140,The SLOGERT Framework for Automated Log Knowledge Graph Construction,2021,10.1007/978-3-030-77385-4_38,reviewed,Include,B09-L33,https://w3id.org/kgdse/report/B09-L33
+141,A High Precision Pipeline for Financial Knowledge Graph Construction,2020,10.18653/V1/2020.COLING-MAIN.84,reviewed,Include,B21-Y02,https://w3id.org/kgdse/report/B21-Y02
+142,KnowLife: a versatile approach for constructing a large knowledge graph for biomedical sciences,2015,10.1186/S12859-015-0549-5,reviewed,Include,B21-Y21,https://w3id.org/kgdse/report/B21-Y21
+143,PeCoQ: A Dataset for Persian Complex Question Answering over Knowledge Graph,2021,10.1109/IKT51791.2020.9345610,reviewed,Include,B16-T25,https://w3id.org/kgdse/report/B16-T25
+144,Research of Chinese intangible cultural heritage knowledge graph construction and attribute value extraction with graph attention network,2022,10.1016/J.IPM.2021.102753,reviewed,Include,B24-AB17,https://w3id.org/kgdse/report/B24-AB17
+145,Multimodal knowledge graph construction of Chinese traditional operas and sentiment and genre recognition,2023,10.1016/J.CULHER.2023.05.003,reviewed,Include,B20-X10,https://w3id.org/kgdse/report/B20-X10
+146,Flow to Candidate: Temporal Knowledge Graph Reasoning With Candidate-Oriented Relational Graph.,2024,10.1109/TNNLS.2024.3406869,reviewed,Include,B19-W08,https://w3id.org/kgdse/report/B19-W08
+147,CEGNet: Constructing and Reasoning on Causal Event Knowledge Graphs for Multimodal Stock Movement Prediction,2026,10.1007/978-981-92-2868-3_18,not retrieved (full text could not be found),,,
+148,Molecular Contrastive Learning with Chemical Element Knowledge Graph,2021,(missing DOI),reviewed,Include,B04-D25,https://w3id.org/kgdse/report/B04-D25
+149,Which Knowledge Graph Is Best for Me?,2018,(missing DOI),not retrieved (full text could not be found),,,
+150,Investigating the Challenges and Prospects of Construction Models for Dynamic Knowledge Graphs,2024,10.1109/ACCESS.2024.3378514,reviewed,Exclude,B19-W14,https://w3id.org/kgdse/report/B19-W14
+151,Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning,2026,10.48550/ARXIV.2608.03161,reviewed,Include,B23-AA15,https://w3id.org/kgdse/report/B23-AA15
+152,GenomicKB: a knowledge graph for the human genome.,2022,10.1093/NAR/GKAC957,reviewed,Include,B21-Y16,https://w3id.org/kgdse/report/B21-Y16
+153,Adaptive multi-hop reasoning with type-aware calibration for process knowledge graph completion,2026,10.1016/J.INS.2026.123643,reviewed,Include,B10-M03,https://w3id.org/kgdse/report/B10-M03
+154,Introduction: What Is a Knowledge Graph?,2020,10.1007/978-3-030-37439-6_1,reviewed,Include,B04-D08,https://w3id.org/kgdse/report/B04-D08
+155,Comprehensive Analysis of Knowledge Graph Embedding Techniques Benchmarked on Link Prediction,2022,10.3390/ELECTRONICS11233866,reviewed,Include,B01-S24,https://w3id.org/kgdse/report/B01-S24
+156,GeoOutageKG: A Multimodal Geospatiotemporal Knowledge Graph for Multiresolution Power Outage Analysis,2025,10.48550/ARXIV.2507.22878,reviewed,Include,B21-Y17,https://w3id.org/kgdse/report/B21-Y17
+157,Collaborative Policy Learning for Open Knowledge Graph Reasoning,2019,10.18653/V1/D19-1269,reviewed,Include,B10-M07,https://w3id.org/kgdse/report/B10-M07
+158,NeuroSymActive: Differentiable Neural-Symbolic Reasoning with Active Exploration for Knowledge Graph Question Answering,2026,10.48550/ARXIV.2602.15353,reviewed,Include,B18-V12,https://w3id.org/kgdse/report/B18-V12
+159,Construction Technology of Knowledge Graph and its Application in Power Grid,2021,10.1051/E3SCONF/202125601039,reviewed,Include,B23-AA08,https://w3id.org/kgdse/report/B23-AA08
+160,Message Passing for Hyper-Relational Knowledge Graphs,2020,10.18653/V1/2020.EMNLP-MAIN.596,reviewed,Include,B03-C19,https://w3id.org/kgdse/report/B03-C19
+161,Towards Foundation Models for Knowledge Graph Reasoning,2023,10.48550/ARXIV.2310.04562,reviewed,Include,B10-M30,https://w3id.org/kgdse/report/B10-M30
+162,Efficient Knowledge Graph Accuracy Evaluation,2019,10.14778/3342263.3342642,reviewed,Include,B02-B09,https://w3id.org/kgdse/report/B02-B09
+163,Deep Learning on Knowledge Graph for Recommender System: A Survey.,2020,(missing DOI),reviewed,Exclude,B07-H03,https://w3id.org/kgdse/report/B07-H03
+164,Knowledge Graph Embedding: An Overview,2023,10.48550/ARXIV.2309.12501,reviewed,Exclude,B12-O26,https://w3id.org/kgdse/report/B12-O26
+165,Relational Message Passing for Fully Inductive Knowledge Graph Completion,2022,10.48550/ARXIV.2210.03994,reviewed,Include,B14-Q09,https://w3id.org/kgdse/report/B14-Q09
+166,Learning temporal granularity with quadruplet networks for temporal knowledge graph completion,2025,10.1038/S41598-025-00446-Z,reviewed,Include,B19-W17,https://w3id.org/kgdse/report/B19-W17
+167,LiterallyWikidata - A Benchmark for Knowledge Graph Completion Using Literals,2021,10.1007/978-3-030-88361-4_30,not retrieved (full text could not be found),,,
+168,Enhancing Question-Answering with Knowledge Graph Retrieval and Generation using LLMs,2024,10.1109/ICAIQSA64000.2024.10882212,reviewed,Include,B17-U05,https://w3id.org/kgdse/report/B17-U05
+169,Diachronic Embedding for Temporal Knowledge Graph Completion,2020,10.1609/AAAI.V34I04.5815,reviewed,Include,B18-V04,https://w3id.org/kgdse/report/B18-V04
+170,Knowledge Graph Completion Method Based on Using Multi-Hop Reasoning,2024,10.1109/ITNT60778.2024.10582376,reviewed,Include,B12-O32,https://w3id.org/kgdse/report/B12-O32
+171,Multi-hop reasoning model for knowledge graph completion on the example of the telecommunications domain,2026,10.1007/S10618-026-01206-X,reviewed,Include,B24-AB08,https://w3id.org/kgdse/report/B24-AB08
+172,Improving GraphRAG with Multi-hop Knowledge Graph Completion on the Example of the Telecommunications Domain,2026,10.1007/S10994-026-07141-8,reviewed,Include,B23-AA20,https://w3id.org/kgdse/report/B23-AA20
+173,PlantExpert: A Knowledge Graph-Augmented Large Language Model for Agricultural Question Answering,2026,10.1016/J.ATECH.2026.102467,reviewed,Include,B24-AB12,https://w3id.org/kgdse/report/B24-AB12
+174,Shared Embedding Based Neural Networks for Knowledge Graph Completion,2018,10.1145/3269206.3271704,reviewed,Include,B14-Q19,https://w3id.org/kgdse/report/B14-Q19
+175,Knowledge graph embedding with concepts,2019,10.1016/J.KNOSYS.2018.10.008,reviewed,Include,B12-O29,https://w3id.org/kgdse/report/B12-O29
+176,What is Event Knowledge Graph: A Survey,2021,10.1109/TKDE.2022.3180362,reviewed,Exclude,B08-J25,https://w3id.org/kgdse/report/B08-J25
+177,A medical question answering system using large language models and knowledge graphs,2022,10.1002/INT.22955,not retrieved (full text could not be found),,,
+178,A knowledge inference model for question answering on an incomplete knowledge graph,2022,10.1007/S10489-022-03927-0,reviewed,Include,B16-T03,https://w3id.org/kgdse/report/B16-T03
+179,An automatic method for constructing machining process knowledge base from knowledge graph,2022,10.1016/J.RCIM.2021.102222,reviewed,Include,B21-Y09,https://w3id.org/kgdse/report/B21-Y09
+180,KnowledgeNavigator: leveraging large language models for enhanced reasoning over knowledge graph,2024,10.1007/S40747-024-01527-8,reviewed,Include,B13-P10,https://w3id.org/kgdse/report/B13-P10
+181,Ontology-Enhanced Knowledge Graph Completion using Large Language Models,2025,10.48550/ARXIV.2507.20643,reviewed,Include,B08-J15,https://w3id.org/kgdse/report/B08-J15
+182,Continual Multimodal Knowledge Graph Learning via Adaptive Replay and Topology Distillation,2026,10.1007/978-981-95-6196-4_21,not retrieved (full text could not be found),,,
+183,Retrieve and Re-rank: A Simple and Effective IR Approach to Simple Question Answering over Knowledge Graphs,2018,10.18653/V1/W18-5504,reviewed,Include,B16-T29,https://w3id.org/kgdse/report/B16-T29
+184,Personalized Health Knowledge Graph,2018,(missing DOI),reviewed,Exclude,B24-AB11,https://w3id.org/kgdse/report/B24-AB11
+185,Beyond Benchmarks: Assessing Knowledge Graph Completion Methods on Non-Benchmark Employee Data,2024,10.1109/ICODSA62899.2024.10652136,reviewed,Include,B01-S14,https://w3id.org/kgdse/report/B01-S14
+186,Open Domain Question Answering based on Text Enhanced Knowledge Graph with Hyperedge Infusion,2020,10.18653/V1/2020.FINDINGS-EMNLP.133,reviewed,Include,B18-V14,https://w3id.org/kgdse/report/B18-V14
+187,SCR: A Completion-then-Reasoning Framework for Multi-hop Question Answering over Incomplete Knowledge Graph,2025,10.1016/J.NEUCOM.2025.131027,reviewed,Include,B18-V27,https://w3id.org/kgdse/report/B18-V27
+188,Construction and Application of a Knowledge Graph,2021,10.3390/RS13132511,reviewed,Include,B09-L09,https://w3id.org/kgdse/report/B09-L09
+189,Overview of Knowledge Graph Construction and Reasoning Enhanced by Large Language Models,2025,10.3778/J.ISSN.1673-9418.2503034,not retrieved (full text could not be found),,,
+190,RMKGC: Rationale-Guided Reasoning with LLM for Multimodal Knowledge Graph Completion,2026,10.1016/J.KNOSYS.2026.117091,reviewed,Include,B20-X18,https://w3id.org/kgdse/report/B20-X18
+191,FoodKG: A Semantics-Driven Knowledge Graph for Food Recommendation,2019,10.1007/978-3-030-30796-7_10,reviewed,Include,B02-I19-10,https://w3id.org/kgdse/report/B02-I19-10
+191,FoodKG: A Semantics-Driven Knowledge Graph for Food Recommendation,2019,10.1007/978-3-030-30796-7_10,reviewed,Include,B21-Y15,https://w3id.org/kgdse/report/B21-Y15
+192,Learning to Represent Knowledge Graphs with Gaussian Embedding,2015,10.1145/2806416.2806502,reviewed,Include,B13-P13,https://w3id.org/kgdse/report/B13-P13
+193,A Heuristic Grafting Strategy for Manufacturing Knowledge Graph Extending and Completion Based on Nature Language Processing: KnowTree,2021,10.1109/ACCESS.2021.3092019,not retrieved (full text could not be found),,,
+194,MoCoSA: Momentum Contrast for Knowledge Graph Completion with Structure-Augmented Pre-trained Language Models,2023,10.48550/ARXIV.2308.08204,reviewed,Include,B10-M20,https://w3id.org/kgdse/report/B10-M20
+195,ISLKG: The Construction of Island Knowledge Graph and Knowledge Reasoning,2023,10.3390/SU151713189,reviewed,Include,B09-L19,https://w3id.org/kgdse/report/B09-L19
+196,GIVE: Structured Reasoning with Knowledge Graph Inspired Veracity Extrapolation,2024,10.48550/ARXIV.2410.08475,reviewed,Include,B10-M12,https://w3id.org/kgdse/report/B10-M12
+197,Rule learning with causal intervention for knowledge graph reasoning,2026,10.1016/J.ASOC.2026.114802,reviewed,Include,B14-Q14,https://w3id.org/kgdse/report/B14-Q14
+198,Construction of Knowledge Graphs: State and Challenges,2023,10.3390/INFO15080509,duplicate of rr_row 199,,,
+199,Construction of Knowledge Graphs: Current State and Challenges,2024,10.3390/INFO15080509,reviewed,Exclude,B09-L12,https://w3id.org/kgdse/report/B09-L12
+200,Knowledge Graphs,2021,10.1145/3447772,not retrieved (full text could not be found),,,
+201,KG-EGV: A Framework for Question Answering with Integrated Knowledge Graphs and Large Language Models,2024,10.3390/ELECTRONICS13234835,reviewed,Include,B17-U19,https://w3id.org/kgdse/report/B17-U19
+202,Soft Reasoning Paths for Knowledge Graph Completion,2025,10.48550/ARXIV.2505.03285,reviewed,Include,B14-Q22,https://w3id.org/kgdse/report/B14-Q22
+203,Cross-Domain Aspect Extraction using Transformers Augmented with Knowledge Graphs,2022,10.1145/3511808.3557275,reviewed,Include,B09-L13,https://w3id.org/kgdse/report/B09-L13
+204,Answering Natural Language Questions by Subgraph Matching over Knowledge Graphs,2018,10.1109/TKDE.2017.2766634,reviewed,Include,B03-C07,https://w3id.org/kgdse/report/B03-C07
+205,A question answering system for assembly process of wind turbines based on multi-modal knowledge graph and large language model,2023,10.1080/09544828.2023.2272555,not retrieved (full text could not be found),,,
+206,An empirical study of pre-trained language models in simple knowledge graph question answering,2023,10.48550/ARXIV.2303.10368,reviewed,Include,B16-T06,https://w3id.org/kgdse/report/B16-T06
+207,LLM-TIKG: Threat intelligence knowledge graph construction utilizing large language model,2024,10.1016/J.COSE.2024.103999,reviewed,Include,B09-L24,https://w3id.org/kgdse/report/B09-L24
+208,Life-Bench: A Benchmark and Knowledge Graph Framework for Multimodal Personalization Beyond Concept Recognition,2026,(missing DOI),reviewed,Include,B02-B14,https://w3id.org/kgdse/report/B02-B14
+209,Beyond Completion: A Foundation Model for General Knowledge Graph Reasoning,2025,10.48550/ARXIV.2505.21926,reviewed,Include,B11-N08,https://w3id.org/kgdse/report/B11-N08
+210,Knowledge Graph Embedding Based Question Answering,2019,10.1145/3289600.3290956,reviewed,Include,B17-U24,https://w3id.org/kgdse/report/B17-U24
+211,DiffusionCom: Structure-Aware Multimodal Diffusion Model for Multimodal Knowledge Graph Completion,2025,10.48550/ARXIV.2504.06543,reviewed,Include,B18-V05,https://w3id.org/kgdse/report/B18-V05
+212,DeepSeek-based dynamic knowledge graph completion framework for aquaculture disease prevention and control,2026,10.1016/J.INPA.2026.03.011,reviewed,Include,B23-AA09,https://w3id.org/kgdse/report/B23-AA09
+213,CaReKGC: A causal-guided structural reasoning framework for LLM-based knowledge graph completion,2026,10.1016/J.ESWA.2026.131943,reviewed,Include,B11-N12,https://w3id.org/kgdse/report/B11-N12
+214,Knowledge Graph Based on Reinforcement Learning: A Survey and New Perspectives,2024,10.1109/ACCESS.2024.3479774,reviewed,Exclude,B07-H22,https://w3id.org/kgdse/report/B07-H22
+215,"A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",2024,10.1007/S44163-024-00175-8,reviewed,Exclude,B06-G13,https://w3id.org/kgdse/report/B06-G13
+216,Assessing LLMs Suitability for Knowledge Graph Completion,2024,10.1007/978-3-031-71170-1_22,reviewed,Include,B11-N06,https://w3id.org/kgdse/report/B11-N06
+217,KGTK: A Toolkit for Large Knowledge Graph Manipulation and Analysis.,2020,10.1007/978-3-030-62466-8_18,reviewed,Include,B04-D13,https://w3id.org/kgdse/report/B04-D13
+218,CSKG: The CommonSense Knowledge Graph,2021,10.1007/978-3-030-77385-4_41,reviewed,Include,B02-B08,https://w3id.org/kgdse/report/B02-B08
+219,Question-Answering System Powered by Knowledge Graph and Generative Pretrained Transformer to Support Risk Identification in Tunnel Projects,2025,10.1061/JCEMD4.COENG-15230,reviewed,Include,B24-AB03,https://w3id.org/kgdse/report/B24-AB03
+220,Knowledge Graph Completeness: A Systematic Literature Review,2021,10.1109/ACCESS.2021.3056622,not retrieved (full text could not be found),,,
+221,Path-based reasoning approach for knowledge graph completion using CNN-BiLSTM with attention mechanism,2020,10.1016/J.ESWA.2019.112960,reviewed,Include,B13-P27,https://w3id.org/kgdse/report/B13-P27
+222,Domain-Specific Knowledge Graph Construction for Semantic Analysis,2020,10.1007/978-3-030-62327-2_40,reviewed,Include,B09-E20-40,https://w3id.org/kgdse/report/B09-E20-40
+223,Improving Knowledge Graph Embeddings with Ontological Reasoning,2021,10.1007/978-3-030-88361-4_24,not retrieved (full text could not be found),,,
+224,Question Answering on Scholarly Knowledge Graphs,2020,10.1007/978-3-030-54956-5_2,not retrieved (full text could not be found),,,
+225,Ontology-Driven Framework for Knowledge Graph Construction from Multimodal Wildfire Data,2026,10.1109/SCSE70081.2026.11499760,reviewed,Include,B20-X14,https://w3id.org/kgdse/report/B20-X14
+226,A Comprehensive Review of Financial Knowledge Graphs,2025,10.1142/S2811032325300014,not retrieved (full text could not be found),,,
+227,Knowledge Graph Completion with Adaptive Sparse Transfer Matrix,2016,10.1609/AAAI.V30I1.10089,reviewed,Include,B12-O25,https://w3id.org/kgdse/report/B12-O25
+228,"A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",2022,10.1109/TNNLS.2021.3070843,reviewed,Exclude,B06-G21,https://w3id.org/kgdse/report/B06-G21
+229,KLR-KGC: Knowledge-Guided LLM Reasoning for Knowledge Graph Completion,2024,10.3390/ELECTRONICS13245037,reviewed,Include,B12-O23,https://w3id.org/kgdse/report/B12-O23
+230,Retrieval and Reasoning on KGs: Integrate Knowledge Graphs into Large Language Models for Complex Question Answering,2024,10.18653/V1/2024.FINDINGS-EMNLP.446,reviewed,Include,B18-V25,https://w3id.org/kgdse/report/B18-V25
+231,STSE: Spatio-Temporal State Embedding for Knowledge Graph Completion,2025,10.1016/J.KNOSYS.2025.113469,reviewed,Include,B20-X26,https://w3id.org/kgdse/report/B20-X26
+232,A Practical Approach to Constructing a Knowledge Graph for Cybersecurity,2018,10.1016/J.ENG.2018.01.004,not retrieved (full text could not be found),,,
+233,Towards Time-Aware Knowledge Graph Completion,2016,(missing DOI),reviewed,Include,B20-X33,https://w3id.org/kgdse/report/B20-X33
+234,Knowledge Graph Question Answering Datasets and Their Generalizability,2022,10.1145/3477495.3531751,reviewed,Include,B02-B13,https://w3id.org/kgdse/report/B02-B13
+235,"ReasoningLM: Enabling Structural Subgraph Reasoning in Pre-trained
+  Language Models for Question Answering over Knowledge Graph",2023,10.48550/ARXIV.2401.00158,reviewed,Include,B16-T28,https://w3id.org/kgdse/report/B16-T28
+236,DiffKG: Knowledge Graph Diffusion Model for Recommendation,2023,10.48550/ARXIV.2312.16890,reviewed,Include,B03-C15,https://w3id.org/kgdse/report/B03-C15
+237,Reaco-Kgc: A Reasoning-Enhanced and Interaction-Corrective Framework Based on Large Language Models for Knowledge Graph Completion,2025,10.2139/SSRN.5387195,reviewed,Include,B14-Q02,https://w3id.org/kgdse/report/B14-Q02
+238,The inductive knowledge graph completion method based on neighbourhood relational learning and BERT,2026,10.1177/01655515261420751,not retrieved (full text could not be found),,,
+239,SemTab 2019: Resources to Benchmark Tabular Data to Knowledge Graph Matching Systems,2020,10.1007/978-3-030-49461-2_30,reviewed,Include,B02-B22,https://w3id.org/kgdse/report/B02-B22
+240,"A survey on knowledge graph evolution: proliferation, dynamic embedding, and versioning",2025,10.1504/IJWGS.2025.144974,reviewed,Exclude,B06-G15,https://w3id.org/kgdse/report/B06-G15
+241,Conversational Question Answering over Knowledge Graphs with Transformer and Graph Attention Networks,2021,10.18653/V1/2021.EACL-MAIN.72,reviewed,Include,B16-T17,https://w3id.org/kgdse/report/B16-T17
+242,Toward a Knowledge Graph of Cybersecurity Countermeasures,2021,(missing DOI),reviewed,Include,B24-AB23,https://w3id.org/kgdse/report/B24-AB23
+243,Combining Knowledge Graphs and Large Language Models,2024,10.48550/ARXIV.2407.06564,reviewed,Exclude,B03-C11,https://w3id.org/kgdse/report/B03-C11
+244,PYTHIA: Universal Question Answering over Knowledge Graphs,2026,10.1145/3770855.3817968,reviewed,Include,B18-V17,https://w3id.org/kgdse/report/B18-V17
+245,Knowledge Graphs: A Practical Review of the Research Landscape,2022,10.3390/INFO13040161,reviewed,Exclude,B07-H14,https://w3id.org/kgdse/report/B07-H14
+246,T2KG: An End-to-End System for Creating Knowledge Graph from Unstructured Text,2017,(missing DOI),reviewed,Include,B05-F21,https://w3id.org/kgdse/report/B05-F21
+247,Comprehensive benchmarking of knowledge graph embeddings methods for Android malware detection,2025,10.1016/J.ESWA.2025.127888,reviewed,Include,B01-S18,https://w3id.org/kgdse/report/B01-S18
+248,Document GraphRAG: Knowledge Graph Enhanced Retrieval Augmented Generation for Document Question Answering Within the Manufacturing Domain,2025,10.3390/ELECTRONICS14112102,reviewed,Include,B23-AA12,https://w3id.org/kgdse/report/B23-AA12
+249,Machine learning and knowledge graph based design rule construction for additive manufacturing,2021,10.1016/J.ADDMA.2020.101620,reviewed,Include,B23-AA28,https://w3id.org/kgdse/report/B23-AA28
+250,Towards knowledge graph reasoning for supply chain risk management using graph neural networks,2022,10.1080/00207543.2022.2100841,reviewed,Include,B24-AB26,https://w3id.org/kgdse/report/B24-AB26
+251,Answering Complex Queries in Knowledge Graphs with Bidirectional Sequence Encoders,2021,10.1609/AAAI.V35I6.16630,reviewed,Include,B03-C01,https://w3id.org/kgdse/report/B03-C01
+252,KG-Tune: Improving embedding models for domain-specific RAG via knowledge graph-driven fine-tuning,2026,10.1007/S10844-026-01054-7,reviewed,Include,B17-U21,https://w3id.org/kgdse/report/B17-U21
+253,Benchmarking Graph Database Backends - What Works Well with Wikidata?,2019,10.14232/ACTACYB.24.1.2019.5,reviewed,Include,B01-S26,https://w3id.org/kgdse/report/B01-S26
+254,Incorporating Literals into Knowledge Graph Embeddings,2019,10.1007/978-3-030-30793-6_20,reviewed,Include,B10-M13,https://w3id.org/kgdse/report/B10-M13
+255,Otter-Knowledge: benchmarks of multimodal knowledge graph representation learning from different sources for drug discovery,2023,10.48550/ARXIV.2306.12802,reviewed,Include,B02-B17,https://w3id.org/kgdse/report/B02-B17
+256,MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations,2025,10.48550/ARXIV.2505.14101,reviewed,Include,B02-B15,https://w3id.org/kgdse/report/B02-B15
+257,SLogic: Subgraph-Informed Logical Rule Learning for Knowledge Graph Completion,2025,10.48550/ARXIV.2510.00279,reviewed,Include,B14-Q21,https://w3id.org/kgdse/report/B14-Q21
+258,A path-based relation networks model for knowledge graph completion,2021,10.1016/J.ESWA.2021.115273,reviewed,Include,B10-M02,https://w3id.org/kgdse/report/B10-M02
+259,VISTA: Visual-Textual Knowledge Graph Representation Learning,2023,10.18653/V1/2023.FINDINGS-EMNLP.488,reviewed,Include,B19-W32,https://w3id.org/kgdse/report/B19-W32
+260,Multimodal Reasoning with Multimodal Knowledge Graph,2024,10.48550/ARXIV.2406.02030,reviewed,Include,B20-X11,https://w3id.org/kgdse/report/B20-X11
+261,TiRano: Tensorized Relation-aware Temporal Reasoning for Accurate Knowledge Graph Completion,2026,10.1145/3770855.3817784,reviewed,Include,B20-X31,https://w3id.org/kgdse/report/B20-X31
+262,Path Reasoning over Knowledge Graph: A Multi-agent and Reinforcement Learning Based Method,2018,10.1109/ICDMW.2018.00135,reviewed,Include,B13-P26,https://w3id.org/kgdse/report/B13-P26
+263,A Survey of Relation Extraction of Knowledge Graphs,2019,10.1007/978-3-030-33982-1_5,reviewed,Exclude,B05-W19-5,https://w3id.org/kgdse/report/B05-W19-5
+264,Food safety Knowledge Graph and Question Answering System,2019,10.1145/3377170.3377260,reviewed,Include,B23-AA16,https://w3id.org/kgdse/report/B23-AA16
+265,AliMeKG: Domain Knowledge Graph Construction and Application in E-commerce,2020,10.1145/3340531.3412685,reviewed,Include,B09-L02,https://w3id.org/kgdse/report/B09-L02
+266,Real-world data medical knowledge graph: construction and applications.,2020,10.1016/J.ARTMED.2020.101817,reviewed,Include,B24-AB15,https://w3id.org/kgdse/report/B24-AB15
+267,Text-guided Legal Knowledge Graph Reasoning,2021,10.1007/978-981-16-6471-7_3,reviewed,Include,B01-K21-3,https://w3id.org/kgdse/report/B01-K21-3
+268,MemoryPath: A deep reinforcement learning framework for incorporating memory component into knowledge graph reasoning,2021,10.1016/J.NEUCOM.2020.08.032,reviewed,Include,B13-P16,https://w3id.org/kgdse/report/B13-P16
+269,Efficient Non-Sampling Knowledge Graph Embedding,2021,10.1145/3442381.3449859,reviewed,Include,B11-N22,https://w3id.org/kgdse/report/B11-N22
+270,Performance benchmark on semantic web repositories for spatially explicit knowledge graph applications,2022,10.1016/J.COMPENVURBSYS.2022.101884,reviewed,Include,B02-B18,https://w3id.org/kgdse/report/B02-B18
+271,Improving knowledge graph completion via increasing embedding interactions,2022,10.1007/S10489-021-02947-6,reviewed,Include,B12-O14,https://w3id.org/kgdse/report/B12-O14
+272,Traffic Accident Detection based on Multimodal Knowledge Graphs,2023,10.1109/RICAI60863.2023.10489808,reviewed,Include,B20-X34,https://w3id.org/kgdse/report/B20-X34
+273,GraphAdapter: Tuning Vision-Language Models With Dual Knowledge Graph,2023,10.48550/ARXIV.2309.13625,reviewed,Exclude,B04-D06,https://w3id.org/kgdse/report/B04-D06
+274,A Survey on Knowledge Graph-Based Recommender Systems,2023,10.1109/CAC59555.2023.10450693,reviewed,Exclude,B06-G19,https://w3id.org/kgdse/report/B06-G19
+275,Knowledge Graph Completion by Jointly Learning Structural Features and Soft Logical Rules,2023,10.1109/TKDE.2021.3108224,reviewed,Include,B12-O31,https://w3id.org/kgdse/report/B12-O31
+276,Hyperbolic Graph Neural Network for Temporal Knowledge Graph Completion,2024,10.63317/5D3DMAUCO8JI,reviewed,Include,B19-W11,https://w3id.org/kgdse/report/B19-W11
+277,Knowledge Graph-Enhanced Large Language Model for Domain-Specific Question Answering Systems,2024,10.36227/TECHRXIV.172963127.77889256/V1,reviewed,Include,B17-U25,https://w3id.org/kgdse/report/B17-U25
+278,"Retrieval, Reasoning, Re-ranking: A Context-Enriched Framework for Knowledge Graph Completion",2024,10.48550/ARXIV.2411.08165,reviewed,Include,B14-Q12,https://w3id.org/kgdse/report/B14-Q12
+279,COSIGN: Contextual Facts Guided Generation for Knowledge Graph Completion,2024,(missing DOI),reviewed,Include,B11-N16,https://w3id.org/kgdse/report/B11-N16
+280,Semantic- and relation-based graph neural network for knowledge graph completion,2024,10.1007/S10489-024-05482-2,reviewed,Include,B14-Q17,https://w3id.org/kgdse/report/B14-Q17
+281,Context-aware Inductive Knowledge Graph Completion with Latent Type Constraints and Subgraph Reasoning,2024,10.1609/AAAI.V39I11.33318,reviewed,Include,B11-N15,https://w3id.org/kgdse/report/B11-N15
+282,"A review of background, methods, limitations and opportunities of knowledge graph completion",2025,10.1016/J.COSREV.2025.100809,reviewed,Exclude,B05-F03,https://w3id.org/kgdse/report/B05-F03
+283,InKrat: Interpretable diagnosis prediction models based on cross-modal knowledge graph semantic retrieval fusion,2025,10.1016/J.INFFUS.2025.103546,reviewed,Include,B04-D07,https://w3id.org/kgdse/report/B04-D07
+284,MKG-Rank: Enhancing Large Language Models with Knowledge Graph for Multilingual Medical Question Answering,2025,10.48550/ARXIV.2503.16131,reviewed,Include,B21-Y24,https://w3id.org/kgdse/report/B21-Y24
+285,Literature Review on Multimodal Knowledge Graphs,2025,10.1007/978-981-96-4016-4_23,not retrieved (full text could not be found),,,
+286,A question-answering framework for geospatial data retrieval enhanced by a knowledge graph and large language models,2025,10.1080/17538947.2025.2510566,not retrieved (full text could not be found),,,
+287,Towards Structure-aware Model for Multi-modal Knowledge Graph Completion,2025,10.48550/ARXIV.2505.21973,reviewed,Include,B20-X32,https://w3id.org/kgdse/report/B20-X32
+288,ViSR-KGC: Visual Subgraph Reasoning with Vision-Language Models for Multimodal Knowledge Graph Completion,2026,10.48550/ARXIV.2608.05833,reviewed,Include,B19-W31,https://w3id.org/kgdse/report/B19-W31
+289,A Framework of Knowledge Graph-Enhanced Large Language Model Based on Global Planning,2026,10.1109/TKDE.2025.3639599,reviewed,Include,B03-C04,https://w3id.org/kgdse/report/B03-C04
+290,SKG-VLA: Scene Knowledge Graph Priors for Structured Scene Semantics and Multimodal Reasoning for Decision Making,2026,10.48550/ARXIV.2605.09343,reviewed,Include,B19-W25,https://w3id.org/kgdse/report/B19-W25
+291,An ontology-guided LightRAG framework for knowledge-graph construction and question answering on precarious rock hazards,2026,10.1007/S12145-026-02258-9,reviewed,Include,B16-T08,https://w3id.org/kgdse/report/B16-T08
+292,Memory-KGC: Memory-augmented structural learning for Knowledge Graph Completion,2026,10.1016/J.IPM.2026.104891,reviewed,Include,B13-P15,https://w3id.org/kgdse/report/B13-P15
+293,Hyper-node Relational Graph Attention Network for Multi-modal Knowledge Graph Completion,2022,10.1145/3545573,reviewed,Include,B19-W12,https://w3id.org/kgdse/report/B19-W12
+294,Knowledge Graph Contrastive Learning Based on Relation-Symmetrical Structure,2023,10.1109/TKDE.2023.3282989,reviewed,Include,B04-D23,https://w3id.org/kgdse/report/B04-D23
+295,DRGI: Deep Relational Graph Infomax for Knowledge Graph Completion,2023,10.1109/TKDE.2021.3110898,reviewed,Include,B11-N20,https://w3id.org/kgdse/report/B11-N20
+296,Simple Yet Effective: Structure Guided Pre-trained Transformer for Multi-modal Knowledge Graph Reasoning,2024,10.1145/3664647.3681112,reviewed,Include,B20-X23,https://w3id.org/kgdse/report/B20-X23
+297,"A Survey of Knowledge Graph Reasoning on Graph Types: Static, Dynamic, and Multi-Modal.",2024,10.1109/TPAMI.2024.3417451,reviewed,Exclude,B05-F16,https://w3id.org/kgdse/report/B05-F16
+298,A Survey of Multi-modal Knowledge Graphs: Technologies and Trends,2024,10.1145/3656579,reviewed,Exclude,B05-F11,https://w3id.org/kgdse/report/B05-F11
+299,Spatiotemporal knowledge graph multi-hop reasoning based on large language models,2025,10.1016/J.ENGAPPAI.2025.113229,reviewed,Include,B20-X24,https://w3id.org/kgdse/report/B20-X24
+300,Learning Entity and Relation Embeddings for Knowledge Graph Completion,2015,10.1609/AAAI.V29I1.9491,reviewed,Include,B10-M18,https://w3id.org/kgdse/report/B10-M18
+301,Multi-Hop Knowledge Graph Reasoning with Reward Shaping,2018,10.18653/V1/D18-1362,reviewed,Include,B13-P20,https://w3id.org/kgdse/report/B13-P20
+302,KGNN: Knowledge Graph Neural Network for Drug-Drug Interaction Prediction,2020,10.24963/IJCAI.2020/380,reviewed,Include,B21-Y20,https://w3id.org/kgdse/report/B21-Y20
+303,Domain knowledge graph-based research progress of knowledge representation,2021,10.1007/S00521-020-05057-5,reviewed,Exclude,B03-C23,https://w3id.org/kgdse/report/B03-C23
+304,Research and Application of Knowledge Graph Technology for Intelligent Question Answering,2021,10.1109/PAAP54281.2021.9720306,reviewed,Include,B18-V24,https://w3id.org/kgdse/report/B18-V24
+305,Knowledge Graph-extended Retrieval Augmented Generation for Question Answering,2025,10.48550/ARXIV.2504.08893,reviewed,Include,B16-T22,https://w3id.org/kgdse/report/B16-T22
+306,MMKG: Multi-Modal Knowledge Graphs,2019,10.1007/978-3-030-21348-0_30,reviewed,Include,B18-V11,https://w3id.org/kgdse/report/B18-V11
+307,Web of Scholars: A Scholar Knowledge Graph,2020,10.1145/3397271.3401405,reviewed,Include,B24-AB31,https://w3id.org/kgdse/report/B24-AB31
+308,Preliminary Study on the Knowledge Graph Construction of Chinese Ancient History and Culture,2020,10.3390/INFO11040186,reviewed,Include,B24-AB13,https://w3id.org/kgdse/report/B24-AB13
+309,K-BERT: Enabling Language Representation with Knowledge Graph,2020,10.1609/AAAI.V34I03.5681,reviewed,Include,B03-C17,https://w3id.org/kgdse/report/B03-C17
+310,KompaRe: A Knowledge Graph Comparative Reasoning System,2021,10.1145/3447548.3467128,reviewed,Include,B13-P11,https://w3id.org/kgdse/report/B13-P11
+311,An Intelligent Question Answering System of the Liao Dynasty Based on Knowledge Graph,2021,10.1007/S44196-021-00010-3,reviewed,Include,B16-T07,https://w3id.org/kgdse/report/B16-T07
+312,A knowledge graph-based approach for exploring railway operational accidents,2021,10.1016/J.RESS.2020.107352,reviewed,Include,B21-Y05,https://w3id.org/kgdse/report/B21-Y05
+313,A review of knowledge graph application scenarios in cyber security,2022,10.48550/ARXIV.2204.04769,reviewed,Exclude,B05-F05,https://w3id.org/kgdse/report/B05-F05
+314,Knowledge graph with machine learning for product design,2022,10.1016/J.CIRP.2022.03.025,reviewed,Include,B23-AA24,https://w3id.org/kgdse/report/B23-AA24
+315,From tabular data to knowledge graphs: A survey of semantic table interpretation tasks and methods,2022,10.1016/J.WEBSEM.2022.100761,reviewed,Exclude,B07-H07,https://w3id.org/kgdse/report/B07-H07
+316,Joint Knowledge Graph Completion and Question Answering,2022,10.1145/3534678.3539289,reviewed,Include,B17-U16,https://w3id.org/kgdse/report/B17-U16
+317,Knowledge Graph Reasoning and Its Applications,2023,10.1145/3580305.3599564,reviewed,Exclude,B13-P02,https://w3id.org/kgdse/report/B13-P02
+318,Research on Traditional Chinese Medicine: Domain Knowledge Graph Completion and Quality Evaluation.,2023,10.2196/55090,reviewed,Include,B02-B20,https://w3id.org/kgdse/report/B02-B20
+319,SiMFy: A Simple Yet Effective Approach for Temporal Knowledge Graph Reasoning,2023,10.18653/V1/2023.FINDINGS-EMNLP.249,reviewed,Include,B20-X22,https://w3id.org/kgdse/report/B20-X22
+320,UrbanKG: An Urban Knowledge Graph System,2023,10.1145/3588577,reviewed,Include,B24-AB30,https://w3id.org/kgdse/report/B24-AB30
+321,Multi-modal Knowledge Graph Completion: A Survey,2024,10.1145/3700906.3700925,reviewed,Exclude,B08-J12,https://w3id.org/kgdse/report/B08-J12
+322,Explore then Determine: A GNN-LLM Synergy Framework for Reasoning over Knowledge Graph,2024,10.48550/ARXIV.2406.01145,reviewed,Include,B11-N29,https://w3id.org/kgdse/report/B11-N29
+323,ISA-KGC: Integrated Semantics-Structure Analysis in Knowledge Graph Completion,2024,10.1109/ACCESS.2024.3384533,reviewed,Include,B12-O18,https://w3id.org/kgdse/report/B12-O18
+324,Large Language Models for Knowledge Graph Embedding: A Survey,2025,10.3390/MATH13142244,reviewed,Exclude,B07-H25,https://w3id.org/kgdse/report/B07-H25
+325,LLM-ACNC: Aerospace Requirement Texts Knowledge Graph Construction Utilizing Large Language Model,2025,10.3390/AEROSPACE12060463,reviewed,Include,B09-L23,https://w3id.org/kgdse/report/B09-L23
+326,Dynamic Vulnerability Knowledge Graph Construction via Multi-Source Data Fusion and Large Language Model Reasoning,2025,10.3390/ELECTRONICS14122334,reviewed,Include,B09-L16,https://w3id.org/kgdse/report/B09-L16
+327,TEQA: Temporal knowledge graph enhanced question answering,2025,10.1016/J.KNOSYS.2025.113916,reviewed,Include,B20-X29,https://w3id.org/kgdse/report/B20-X29
+328,ECKGBench: Benchmarking Large Language Models in E-commerce Leveraging Knowledge Graph,2025,10.48550/ARXIV.2503.15990,reviewed,Include,B01-S22,https://w3id.org/kgdse/report/B01-S22
+329,"Knowledge graph reasoning: Mainstream methods, applications and prospects",2025,10.1016/J.ENGAPPAI.2025.111625,reviewed,Exclude,B13-P03,https://w3id.org/kgdse/report/B13-P03
+330,"Hyperbolic Learning for Structured Data, Knowledge, and Memory: A Tutorial",2026,10.1145/3770855.3816467,reviewed,Exclude,B04-D02,https://w3id.org/kgdse/report/B04-D02
+331,Co-MedGraphRAG: A Collaborative Large–Small Model Medical Question-Answering Framework Enhanced by Knowledge Graph Reasoning,2026,10.3390/INFO17030247,reviewed,Include,B23-AA04,https://w3id.org/kgdse/report/B23-AA04
+332,Dual-Path LLM Reasoning for Multimodal Few-Shot Knowledge Graph Completion,2026,10.48550/ARXIV.2607.26909,reviewed,Include,B18-V06,https://w3id.org/kgdse/report/B18-V06
+333,A Hybrid Collaborative Filtering and Knowledge Graph-Based Cross-Domain Recommendation Method for Multimodal Teaching Resources,2026,10.1016/J.CAEAI.2026.100678,reviewed,Include,B21-Y03,https://w3id.org/kgdse/report/B21-Y03
+334,Uncertainty-aware contrastive learning for few-shot knowledge graph completion,2026,10.1016/J.INFFUS.2026.104540,reviewed,Include,B14-Q29,https://w3id.org/kgdse/report/B14-Q29
+335,Complex Question Answering Over Temporal Knowledge Graphs,2022,10.1007/978-3-031-20891-1_6,not retrieved (full text could not be found),,,
+336,Fact Embedding through Diffusion Model for Knowledge Graph Completion,2024,10.1145/3589334.3645451,reviewed,Include,B11-N30,https://w3id.org/kgdse/report/B11-N30
+337,EPERM: An Evidence Path Enhanced Reasoning Model for Knowledge Graph Question and Answering,2025,10.48550/ARXIV.2502.16171,reviewed,Include,B11-N27,https://w3id.org/kgdse/report/B11-N27
+338,Utilizing Textual Information in Knowledge Graph Embedding: A Survey of Methods and Applications,2020,10.1109/ACCESS.2020.2995074,reviewed,Exclude,B08-J24,https://w3id.org/kgdse/report/B08-J24
+339,"KARMA: Leveraging Multi-Agent LLMs for Automated Knowledge Graph
+  Enrichment",2025,10.48550/ARXIV.2502.06472,reviewed,Include,B04-D10,https://w3id.org/kgdse/report/B04-D10
+340,"Biomedical Knowledge Graph: A Survey of Domains, Tasks, and Real-World
+  Applications",2025,10.48550/ARXIV.2501.11632,reviewed,Exclude,B06-G23,https://w3id.org/kgdse/report/B06-G23
+341,A Survey on Knowledge Graph-based Methods for Automated Driving,2022,10.48550/ARXIV.2210.08119,reviewed,Exclude,B06-G07,https://w3id.org/kgdse/report/B06-G07
+342,Semantic Interaction Matching Network for Few-shot Knowledge Graph Completion,2023,10.1145/3589557,reviewed,Include,B14-Q18,https://w3id.org/kgdse/report/B14-Q18
+343,Bridging the Gap between Knowledge Graphs and LLMs for Multi-hop Question Answering,2025,10.1145/3746252.3760973,reviewed,Include,B16-T11,https://w3id.org/kgdse/report/B16-T11
+344,Differentiating Concepts and Instances for Knowledge Graph Embedding,2018,10.18653/V1/D18-1222,reviewed,Include,B10-M10,https://w3id.org/kgdse/report/B10-M10
+345,Causal knowledge graph construction and evaluation for clinical decision support of diabetic nephropathy,2023,10.1016/J.JBI.2023.104298,reviewed,Include,B23-AA02,https://w3id.org/kgdse/report/B23-AA02
+346,ELPKG: A High-Accuracy Link Prediction Approach for Knowledge Graph Completion,2019,10.3390/SYM11091096,reviewed,Include,B11-N24,https://w3id.org/kgdse/report/B11-N24
+347,Knowledge graph construction and application in geosciences: A review,2022,10.1016/J.CAGEO.2022.105082,reviewed,Exclude,B07-H18,https://w3id.org/kgdse/report/B07-H18
+348,A Survey On Few-shot Knowledge Graph Completion with Structural and Commonsense Knowledge,2023,10.48550/ARXIV.2301.01172,reviewed,Exclude,B06-G01,https://w3id.org/kgdse/report/B06-G01
+349,BERT-based Question Answering using Knowledge Graph Embeddings in Nuclear Power Domain,2023,10.1109/CSCWD57460.2023.10152692,reviewed,Include,B21-Y11,https://w3id.org/kgdse/report/B21-Y11
+350,KGExplainer: Towards Exploring Connected Subgraph Explanations for Knowledge Graph Completion,2024,10.48550/ARXIV.2404.03893,reviewed,Include,B12-O21,https://w3id.org/kgdse/report/B12-O21
+351,f-KGQA: A Fuzzy Question Answering System for Knowledge Graphs,2024,10.1016/J.FSS.2024.109117,reviewed,Include,B17-U10,https://w3id.org/kgdse/report/B17-U10
+352,S²DN: Learning to Denoise Unconvincing Knowledge for Inductive Knowledge Graph Completion,2025,10.1609/AAAI.V39I12.33346,reviewed,Include,B14-Q15,https://w3id.org/kgdse/report/B14-Q15
+353,Multimodal Knowledge Graph Completion via Relation-Aware Negative Sampling with Diffusion-Based Interpolation,2026,10.14778/3819518.3819526,not retrieved (full text could not be found),,,
+354,APKGC: an Adaptive and Prompt-Tuning Framework for Knowledge Graph Completion,2025,10.1016/J.KNOSYS.2025.114950,reviewed,Include,B11-N05,https://w3id.org/kgdse/report/B11-N05
+355,OpenIE-based approach for Knowledge Graph construction from text,2018,10.1016/J.ESWA.2018.07.017,reviewed,Include,B09-L27,https://w3id.org/kgdse/report/B09-L27
+356,Cross-sectional buildings energy benchmarking knowledge graph: Barcelona city scale dataset,2025,10.1016/J.DIB.2025.111958,not retrieved (full text could not be found),,,
+357,TempoQR: Temporal Question Reasoning over Knowledge Graphs,2022,10.1609/AAAI.V36I5.20526,reviewed,Include,B19-W26,https://w3id.org/kgdse/report/B19-W26
+358,Reinforced Anytime Bottom Up Rule Learning for Knowledge Graph Completion,2020,(missing DOI),reviewed,Include,B14-Q06,https://w3id.org/kgdse/report/B14-Q06
+359,Creation and Utilisation of Domain Specific Knowledge Graphs (DSKG) for E-Learning,2021,(missing DOI),reviewed,Include,B03-C12,https://w3id.org/kgdse/report/B03-C12
+360,Knowledge Graph Generation From Text,2022,10.48550/ARXIV.2211.10511,reviewed,Include,B08-J07,https://w3id.org/kgdse/report/B08-J07
+361,Synthesizing Knowledge Graphs for Link and Type Prediction Benchmarking,2017,10.1007/978-3-319-58068-5_9,reviewed,Include,B02-E17-9,https://w3id.org/kgdse/report/B02-E17-9
+362,Structure-Information-Based Reasoning over the Knowledge Graph: A Survey of Methods and Applications,2024,10.1145/3671148,reviewed,Exclude,B08-J19,https://w3id.org/kgdse/report/B08-J19
+363,Temporal Knowledge Graph Completion using Box Embeddings,2021,10.1609/AAAI.V36I7.20746,reviewed,Include,B19-W27,https://w3id.org/kgdse/report/B19-W27
+364,Developing a Scalable Benchmark for Assessing Large Language Models in Knowledge Graph Engineering,2023,10.48550/ARXIV.2308.16622,reviewed,Include,B01-S19,https://w3id.org/kgdse/report/B01-S19
+365,Constraint-based Multi-hop Question Answering with Knowledge Graph,2022,10.18653/V1/2022.NAACL-INDUSTRY.31,reviewed,Include,B16-T15,https://w3id.org/kgdse/report/B16-T15
+366,Discovering protein drug targets using knowledge graph embeddings,2019,10.1093/BIOINFORMATICS/BTZ600,reviewed,Include,B23-AA11,https://w3id.org/kgdse/report/B23-AA11
+367,Biological applications of knowledge graph embedding models,2021,10.1093/BIB/BBAA012,reviewed,Include,B11-N10,https://w3id.org/kgdse/report/B11-N10
+368,A Survey on Visual Transfer Learning using Knowledge Graphs,2022,10.3233/SW-212959,not retrieved (full text could not be found),,,
+369,TUDataset: A collection of benchmark datasets for learning with graphs.,2020,(missing DOI),reviewed,Exclude,B02-B24,https://w3id.org/kgdse/report/B02-B24
+370,A Multimodal Translation-Based Approach for Knowledge Graph Representation Learning,2018,10.18653/V1/S18-2027,reviewed,Include,B18-V01,https://w3id.org/kgdse/report/B18-V01
+371,propnet: A Knowledge Graph for Materials Science,2020,10.1016/J.MATT.2019.11.013,reviewed,Include,B21-Y25,https://w3id.org/kgdse/report/B21-Y25
+372,Benchmarking Automated Knowledge Graph Construction from Semi-Structured Data,2026,10.48550/ARXIV.2609.26985,reviewed,Include,B01-S11,https://w3id.org/kgdse/report/B01-S11
+373,Knowledge graph fusion for smart systems: A Survey,2020,10.1016/J.INFFUS.2020.03.014,reviewed,Exclude,B07-H19,https://w3id.org/kgdse/report/B07-H19
+374,DOZEN: Cross-Domain Zero Shot Named Entity Recognition with Knowledge Graph,2021,10.1145/3404835.3463113,reviewed,Include,B04-D01,https://w3id.org/kgdse/report/B04-D01
+375,Unified link prediction modeling for enhanced knowledge graph completion task,2025,10.1016/J.ESWA.2025.127356,reviewed,Include,B14-Q30,https://w3id.org/kgdse/report/B14-Q30
+376,AuthentiCity: A Multi-Source Provenance-Aware Knowledge Graph and Benchmark for 3D City Models,2026,10.48550/ARXIV.2607.25243,reviewed,Include,B01-S08,https://w3id.org/kgdse/report/B01-S08
+377,StepChain GraphRAG: Reasoning Over Knowledge Graphs for Multi-Hop Question Answering,2025,10.48550/ARXIV.2510.02827,reviewed,Include,B18-V29,https://w3id.org/kgdse/report/B18-V29
+378,Holographic embeddings of knowledge graphs,2016,(missing DOI),reviewed,Include,B12-O12,https://w3id.org/kgdse/report/B12-O12
+379,A Review of Relational Machine Learning for Knowledge Graphs,2016,10.1109/JPROC.2015.2483592,reviewed,Exclude,B05-F14,https://w3id.org/kgdse/report/B05-F14
+380,"Knowledge graph embedding via reasoning over entities, relations, and text",2019,10.1016/J.FUTURE.2018.09.040,reviewed,Include,B12-O28,https://w3id.org/kgdse/report/B12-O28
+381,Multimodal Knowledge Graph and Blockchain Technology Based on Embedded IOT Systems,2025,10.1142/S0129156425403286,not retrieved (full text could not be found),,,
+382,Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering,2025,10.48550/ARXIV.2508.08785,reviewed,Include,B16-T26,https://w3id.org/kgdse/report/B16-T26
+383,Intelligent Generation of Construction Technology Disclosure Plans for Deep Foundation Pit Engineering Based on Multimodal Knowledge Graphs,2025,10.3390/BUILDINGS15183264,reviewed,Include,B19-W13,https://w3id.org/kgdse/report/B19-W13
+384,Zero-Shot Temporal Knowledge Graph Completion: An LLM-Guided Approach,2026,10.1016/J.ASOC.2026.116469,reviewed,Include,B20-X35,https://w3id.org/kgdse/report/B20-X35
+385,Creating a Scholarly Knowledge Graph from Survey Article Tables,2020,10.1007/978-3-030-64452-9_35,reviewed,Include,B07-A20-35,https://w3id.org/kgdse/report/B07-A20-35
+386,"Reshaping the Knowledge Graph by Connecting Researchers, Data and Practices in ResearchSpace",2018,10.1007/978-3-030-00668-6_20,reviewed,Include,B05-I18-20,https://w3id.org/kgdse/report/B05-I18-20
+387,A Hybrid LLM–Knowledge Graph Framework for Accurate Biomedical Question Answering,2025,10.38094/JASTT62404,reviewed,Include,B21-Y19,https://w3id.org/kgdse/report/B21-Y19
+388,Dialogue Benchmark Generation from Knowledge Graphs with Cost-Effective Retrieval-Augmented LLMs,2025,10.1145/3709681,reviewed,Include,B01-S21,https://w3id.org/kgdse/report/B01-S21
+389,CBench: demonstrating comprehensive evaluation of question answering systems over knowledge graphs through deep analysis of benchmarks,2021,10.14778/3476311.3476326,reviewed,Include,B01-S15,https://w3id.org/kgdse/report/B01-S15
+390,KGRecSys: Knowledge graph-based recommendation systems,2024,10.1201/9781003565529-18,reviewed,Exclude,B04-D12,https://w3id.org/kgdse/report/B04-D12
+391,Towards a biodiversity knowledge graph,2016,10.3897/RIO.2.E8767,reviewed,Exclude,B05-F23,https://w3id.org/kgdse/report/B05-F23
+392,C-CLUE: A Benchmark of Classical Chinese Based on a Crowdsourcing System for Knowledge Graph Construction,2021,10.1007/978-981-16-6471-7_24,reviewed,Include,B01-K21-24,https://w3id.org/kgdse/report/B01-K21-24
+393,Taxonomy-Driven Knowledge Graph Construction for Domain-Specific Scientific Applications,2025,10.18653/V1/2025.FINDINGS-ACL.223,reviewed,Include,B21-Y27,https://w3id.org/kgdse/report/B21-Y27
+394,Generating Domain-Specific Knowledge Graphs from Large Language Models,2025,10.18653/V1/2025.FINDINGS-ACL.602,reviewed,Include,B04-D05,https://w3id.org/kgdse/report/B04-D05
+395,Optimizing Knowledge Graph Embeddings for Enhanced Question Answering Performance,2024,10.1109/ICCNS62192.2024.10776440,reviewed,Include,B18-V16,https://w3id.org/kgdse/report/B18-V16
+396,Knowledge graph refinement: A survey of approaches and evaluation methods,2016,10.3233/SW-160218,not retrieved (full text could not be found),,,
+397,Knowledge Graphs: Opportunities and Challenges,2023,10.1007/S10462-023-10465-9,reviewed,Exclude,B04-D17,https://w3id.org/kgdse/report/B04-D17
+398,Multimodal Knowledge Graph-Enabled Steel Product Development,2024,10.1109/CSCWD61410.2024.10580516,reviewed,Include,B20-X13,https://w3id.org/kgdse/report/B20-X13
+399,Adaptive multimodal graph learning for knowledge graph completion,2025,10.1007/S10618-025-01139-X,reviewed,Include,B19-W02,https://w3id.org/kgdse/report/B19-W02
+400,Can Machine Translation be a Reasonable Alternative for Multilingual Question Answering Systems over Knowledge Graphs?,2022,10.1145/3485447.3511940,reviewed,Include,B23-AA01,https://w3id.org/kgdse/report/B23-AA01
+401,Multilingual question answering systems for knowledge graphs – a survey,2024,10.3233/SW-243633,not retrieved (full text could not be found),,,
+402,BERT+vnKG: Using Deep Learning and Knowledge Graph to Improve Vietnamese Question Answering System,2020,10.14569/IJACSA.2020.0110761,reviewed,Include,B16-T10,https://w3id.org/kgdse/report/B16-T10
+403,Knowledge Graph Identification,2013,10.1007/978-3-642-41335-3_34,not retrieved (full text could not be found),,,
+404,Capturing Symbolic Knowledge of Constraints and Incompleteness to Guide Inductive Learning in Neuro-Symbolic Knowledge Graph Completion,2025,10.1145/3731443.3771355,reviewed,Include,B11-N11,https://w3id.org/kgdse/report/B11-N11
+405,Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering,2024,10.48550/ARXIV.2409.04181,reviewed,Include,B16-T14,https://w3id.org/kgdse/report/B16-T14
+406,Bi-directional Learning of Logical Rules with Type Constraints for Knowledge Graph Completion,2024,10.1145/3627673.3679695,reviewed,Include,B11-N09,https://w3id.org/kgdse/report/B11-N09
+407,Addressing Shortcomings in Fair Graph Learning Datasets: Towards a New Benchmark,2024,10.48550/ARXIV.2403.06017,reviewed,Include,B01-S07,https://w3id.org/kgdse/report/B01-S07
+408,Plan of Knowledge: Retrieval-Augmented Large Language Models for Temporal Knowledge Graph Question Answering,2025,10.48550/ARXIV.2511.04072,reviewed,Include,B20-X15,https://w3id.org/kgdse/report/B20-X15
+409,Agriculture Knowledge Graph Construction and Application,2021,10.1088/1742-6596/1756/1/012010,reviewed,Exclude,B21-Y08,https://w3id.org/kgdse/report/B21-Y08
+410,Stepwise Reasoning for Multi-Relation Question Answering over Knowledge Graph with Weak Supervision,2020,10.1145/3336191.3371812,reviewed,Include,B18-V30,https://w3id.org/kgdse/report/B18-V30
+411,Joint Pre-Encoding Representation and Structure Embedding for Efficient and Low-Resource Knowledge Graph Completion,2024,10.18653/V1/2024.EMNLP-MAIN.851,reviewed,Include,B12-O19,https://w3id.org/kgdse/report/B12-O19
+412,Earthquake event knowledge graph construction and reasoning,2024,10.1080/19475705.2024.2383768,reviewed,Include,B09-L17,https://w3id.org/kgdse/report/B09-L17
+413,RNNLogic: Learning Logic Rules for Reasoning on Knowledge Graphs,2021,(missing DOI),reviewed,Include,B14-Q13,https://w3id.org/kgdse/report/B14-Q13
+414,A Review on the Application of Knowledge Graph Technology in the Medical Field,2022,10.1155/2022/3212370,not retrieved (full text could not be found),,,
+415,A Survey of Knowledge Graph Approaches and Applications in Education,2024,10.3390/ELECTRONICS13132537,reviewed,Exclude,B05-F09,https://w3id.org/kgdse/report/B05-F09
+416,Knowledge-graph-based explainable AI: A systematic review,2022,10.1177/01655515221112844,not retrieved (full text could not be found),,,
+417,SPARQL Generation: an analysis on fine-tuning OpenLLaMA for Question Answering over a Life Science Knowledge Graph,2024,10.48550/ARXIV.2402.04627,reviewed,Include,B24-AB20,https://w3id.org/kgdse/report/B24-AB20
+418,ICSThreatQA: A Knowledge-Graph Enhanced Question Answering Model for Industrial Control System Threat Intelligence,2025,10.1016/J.ESWA.2025.130180,reviewed,Include,B23-AA19,https://w3id.org/kgdse/report/B23-AA19
+419,Zep: A Temporal Knowledge Graph Architecture for Agent Memory,2025,10.48550/ARXIV.2501.13956,reviewed,Include,B19-W33,https://w3id.org/kgdse/report/B19-W33
+420,Improving Question Answering Systems Using Knowledge Graph Integration and NLP Techniques,2025,10.1109/ICDSAAI65575.2025.11011718,reviewed,Include,B17-U14,https://w3id.org/kgdse/report/B17-U14
+421,Beta Embeddings for Multi-Hop Logical Reasoning in Knowledge Graphs,2020,(missing DOI),reviewed,Include,B10-M05,https://w3id.org/kgdse/report/B10-M05
+422,SMORE: Knowledge Graph Completion and Multi-hop Reasoning in Massive Knowledge Graphs,2021,10.1145/3534678.3539405,reviewed,Include,B10-M27,https://w3id.org/kgdse/report/B10-M27
+423,Explicit Knowledge Graph Reasoning for Conversational Recommendation,2023,10.1145/3637216,reviewed,Include,B17-U08,https://w3id.org/kgdse/report/B17-U08
+424,Hierarchical Self-Attention Embedding for Temporal Knowledge Graph Completion,2023,10.1145/3543507.3583397,reviewed,Include,B19-W10,https://w3id.org/kgdse/report/B19-W10
+425,Knowledge Graph Application in Education: a Literature Review,2019,10.18778/0208-6018.342.01,reviewed,Exclude,B07-H10,https://w3id.org/kgdse/report/B07-H10
+426,LifeGraph: A Knowledge Graph for Lifelogs,2020,10.1145/3379172.3391717,reviewed,Include,B03-C18,https://w3id.org/kgdse/report/B03-C18
+427,Knowledge Graph Embedding for Link Prediction: A Comparative Analysis,2021,10.1145/3424672,reviewed,Include,B12-O27,https://w3id.org/kgdse/report/B12-O27
+428,MediaGraph: A Content-Aware Data Model and Query Framework for Multimodal Knowledge Graphs,2026,10.48550/ARXIV.2608.18895,reviewed,Include,B19-W19,https://w3id.org/kgdse/report/B19-W19
+429,Relational Pattern Benchmarking on the Knowledge Graph Link Prediction Task,2021,(missing DOI),reviewed,Include,B02-B16,https://w3id.org/kgdse/report/B02-B16
+430,ChronoR: Rotation Based Temporal Knowledge Graph Embedding,2021,10.1609/AAAI.V35I7.16802,reviewed,Include,B19-W05,https://w3id.org/kgdse/report/B19-W05
+431,CoDEx: A Comprehensive Knowledge Graph Completion Benchmark,2020,10.5281/ZENODO.4281093,reviewed,Include,B01-S16,https://w3id.org/kgdse/report/B01-S16
+432,GraphEval: A Knowledge-Graph Based LLM Hallucination Evaluation Framework,2024,10.48550/ARXIV.2407.10793,reviewed,Include,B02-B10,https://w3id.org/kgdse/report/B02-B10
+433,A knowledge graph to interpret clinical proteomics data,2022,10.1038/S41587-021-01145-6,reviewed,Include,B21-Y04,https://w3id.org/kgdse/report/B21-Y04
+434,A Survey on Knowledge Graph Structure and Knowledge Graph Embeddings,2024,10.48550/ARXIV.2412.10092,reviewed,Exclude,B06-G06,https://w3id.org/kgdse/report/B06-G06
+435,Benchmarking Fairness-aware Graph Neural Networks in Knowledge Graphs,2025,10.48550/ARXIV.2510.18473,reviewed,Include,B01-S12,https://w3id.org/kgdse/report/B01-S12
+436,Improving Multi-hop Question Answering over Knowledge Graphs using Knowledge Base Embeddings,2020,10.18653/V1/2020.ACL-MAIN.412,reviewed,Include,B17-U13,https://w3id.org/kgdse/report/B17-U13
+437,Sequence-to-Sequence Knowledge Graph Completion and Question Answering,2022,(missing DOI),reviewed,Include,B18-V28,https://w3id.org/kgdse/report/B18-V28
+438,Expanding End-to-End Question Answering on Differentiable Knowledge Graphs with Intersection.,2021,(missing DOI),reviewed,Include,B17-U07,https://w3id.org/kgdse/report/B17-U07
+439,Knowledge Graphs as a source of trust for LLM-powered enterprise question answering,2025,10.1016/J.WEBSEM.2024.100858,reviewed,Exclude,B23-AA26,https://w3id.org/kgdse/report/B23-AA26
+440,Knowledge Questions from Knowledge Graphs,2017,10.1145/3121050.3121073,reviewed,Include,B04-D18,https://w3id.org/kgdse/report/B04-D18
+441,An Open-World Extension to Knowledge Graph Completion Models,2019,10.1609/AAAI.V33I01.33013044,reviewed,Include,B10-M04,https://w3id.org/kgdse/report/B10-M04
+442,LAFA: Multimodal Knowledge Graph Completion with Link Aware Fusion and Aggregation,2024,10.1609/AAAI.V38I8.28744,reviewed,Include,B19-W15,https://w3id.org/kgdse/report/B19-W15
+443,Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk,2022,10.1038/S41467-022-32111-8,reviewed,Include,B04-D22,https://w3id.org/kgdse/report/B04-D22
+444,TwiRGCN: Temporally Weighted Graph Convolution for Question Answering over Temporal Knowledge Graphs,2022,10.48550/ARXIV.2210.06281,reviewed,Include,B19-W29,https://w3id.org/kgdse/report/B19-W29
+445,Multimodal Knowledge Graph Completion Using CLIP-Enhanced Hyper-Node Relational Graph Attention Networks,2024,10.1109/ICESC60852.2024.10689933,reviewed,Include,B20-X12,https://w3id.org/kgdse/report/B20-X12
+446,Modeling Relation Paths for Knowledge Graph Completion,2021,10.1109/TKDE.2020.2970044,reviewed,Include,B13-P17,https://w3id.org/kgdse/report/B13-P17
+447,A comprehensive overview of knowledge graph completion,2022,10.1016/J.KNOSYS.2022.109597,reviewed,Exclude,B10-M01,https://w3id.org/kgdse/report/B10-M01
+448,ProjE: embedding projection for knowledge graph completion,2017,(missing DOI),reviewed,Include,B13-P29,https://w3id.org/kgdse/report/B13-P29
+449,Semantic Health Knowledge Graph: Semantic Integration of Heterogeneous Medical Knowledge and Services,2017,10.1155/2017/2858423,reviewed,Include,B24-AB01,https://w3id.org/kgdse/report/B24-AB01
+450,Open-World Knowledge Graph Completion,2018,(missing DOI),reviewed,Include,B10-M22,https://w3id.org/kgdse/report/B10-M22
+451,Distance-Based Propagation for Efficient Knowledge Graph Reasoning,2023,10.48550/ARXIV.2311.01024,reviewed,Include,B11-N18,https://w3id.org/kgdse/report/B11-N18
+452,Engineering Knowledge Graph from Patent Database,2022,10.1115/1.4052293,not retrieved (full text could not be found),,,
+453,A Knowledge Graph Perspective on Knowledge Engineering,2022,10.1007/S42979-022-01429-X,reviewed,Include,B03-C25,https://w3id.org/kgdse/report/B03-C25
+454,No One is Perfect: Analysing the Performance of Question Answering Components over the DBpedia Knowledge Graph,2018,10.1016/J.WEBSEM.2020.100594,reviewed,Include,B18-V13,https://w3id.org/kgdse/report/B18-V13
+455,Question Answering System using Knowledge Graphs,2023,10.1109/ICICT57646.2023.10134047,reviewed,Include,B18-V20,https://w3id.org/kgdse/report/B18-V20
+456,Biomedical knowledge graph-optimized prompt generation for large language models,2023,10.1093/BIOINFORMATICS/BTAE560,reviewed,Include,B21-Y12,https://w3id.org/kgdse/report/B21-Y12
+457,Mining Summaries for Knowledge Graph Search,2016,10.1109/ICDM.2016.0162,reviewed,Include,B04-D24,https://w3id.org/kgdse/report/B04-D24
+458,Advancements in Complex Knowledge Graph Question Answering: A Survey,2023,10.3390/ELECTRONICS12214395,reviewed,Exclude,B06-G22,https://w3id.org/kgdse/report/B06-G22
+459,Incorporating structural knowledge into language models for open knowledge graph completion,2024,10.1007/S11280-024-01314-Y,reviewed,Include,B12-O15,https://w3id.org/kgdse/report/B12-O15
+460,FlowPath: From Discrete Paths to Continuous Semantic Flows for Knowledge Graph Completion,2026,10.1145/3770855.3818167,reviewed,Include,B11-N31,https://w3id.org/kgdse/report/B11-N31
+461,The Materials Experiment Knowledge Graph,2023,10.26434/CHEMRXIV-2023-MD55T,reviewed,Include,B21-Y28,https://w3id.org/kgdse/report/B21-Y28
+462,Adding Realtime Coverage to the Google Knowledge Graph,2012,(missing DOI),reviewed,Include,B03-C06,https://w3id.org/kgdse/report/B03-C06
+463,Fact Finder -- Enhancing Domain Expertise of Large Language Models by Incorporating Knowledge Graphs,2024,10.48550/ARXIV.2408.03010,reviewed,Include,B04-D04,https://w3id.org/kgdse/report/B04-D04
+464,"A survey based on knowledge graph in fault diagnosis, analysis and prediction: key technologies and challenges",2020,10.1109/ICAICE51518.2020.00096,reviewed,Exclude,B05-F15,https://w3id.org/kgdse/report/B05-F15
+465,Automatic Construction of Subject Knowledge Graph based on Educational Big Data,2020,10.1145/3396452.3396458,reviewed,Include,B21-Y10,https://w3id.org/kgdse/report/B21-Y10
+466,Temporal Knowledge Graph Question Answering: A Survey,2024,10.48550/ARXIV.2406.14191,reviewed,Exclude,B08-J22,https://w3id.org/kgdse/report/B08-J22
+467,Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study over Open-ended Question Answering,2024,10.48550/ARXIV.2410.08085,reviewed,Include,B16-T12,https://w3id.org/kgdse/report/B16-T12
+468,FiDeLiS: Faithful Reasoning in Large Language Models for Knowledge Graph Question Answering,2025,10.18653/V1/2025.FINDINGS-ACL.436,reviewed,Include,B17-U09,https://w3id.org/kgdse/report/B17-U09
+469,Recurrent knowledge graph embedding for effective recommendation,2018,10.1145/3240323.3240361,reviewed,Include,B14-Q05,https://w3id.org/kgdse/report/B14-Q05
+470,RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space,2019,(missing DOI),reviewed,Include,B10-M26,https://w3id.org/kgdse/report/B10-M26
+471,A Re-evaluation of Knowledge Graph Completion Methods,2020,10.18653/V1/2020.ACL-MAIN.489,reviewed,Include,B01-S03,https://w3id.org/kgdse/report/B01-S03
+472,Knowledge Association with Hyperbolic Knowledge Graph Embeddings,2020,10.18653/V1/2020.EMNLP-MAIN.460,reviewed,Include,B10-M16,https://w3id.org/kgdse/report/B10-M16
+473,A benchmarking study of embedding-based entity alignment for knowledge graphs,2020,10.14778/3407790.3407828,reviewed,Include,B01-S05,https://w3id.org/kgdse/report/B01-S05
+474,"JointLK: Joint Reasoning with Language Models and Knowledge Graphs for
+  Commonsense Question Answering",2021,(missing DOI),reviewed,Include,B17-U17,https://w3id.org/kgdse/report/B17-U17
+475,Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph,2023,(missing DOI),reviewed,Include,B10-M29,https://w3id.org/kgdse/report/B10-M29
+476,Query-Enhanced Adaptive Semantic Path Reasoning for Inductive Knowledge Graph Completion,2024,10.48550/ARXIV.2406.02205,reviewed,Include,B14-Q01,https://w3id.org/kgdse/report/B14-Q01
+477,CEGRL-TKGR: A Causal Enhanced Graph Representation Learning Framework for Temporal Knowledge Graph Reasoning,2024,(missing DOI),reviewed,Include,B19-W04,https://w3id.org/kgdse/report/B19-W04
+478,"TimelineKGQA: A Comprehensive Question-Answer Pair Generator for
+  Temporal Knowledge Graphs",2025,10.48550/ARXIV.2501.04343,reviewed,Include,B19-W28,https://w3id.org/kgdse/report/B19-W28
+479,Knowledge Graphs Meet Graph Neural Networks: A Comprehensive Survey,2026,10.1145/3814608,reviewed,Exclude,B07-H15,https://w3id.org/kgdse/report/B07-H15
+480,Defining a Knowledge Graph Development Process Through a Systematic Review,2022,10.1145/3522586,reviewed,Exclude,B07-H04,https://w3id.org/kgdse/report/B07-H04
+481,Research on the Construction of a Knowledge Graph and Knowledge Reasoning Model in the Field of Urban Traffic,2021,10.3390/SU13063191,reviewed,Include,B24-AB18,https://w3id.org/kgdse/report/B24-AB18
+482,Paths-over-Graph: Knowledge Graph Enpowered Large Language Model Reasoning,2024,(missing DOI),reviewed,Include,B24-AB10,https://w3id.org/kgdse/report/B24-AB10
+483,Enhancement of Power Equipment Management Using Knowledge Graph,2019,10.1109/ISGT-ASIA.2019.8881348,reviewed,Include,B23-AA14,https://w3id.org/kgdse/report/B23-AA14
+484,Construction and application of an ontology-based domain-specific knowledge graph for petroleum exploration and development,2022,10.1016/J.GSF.2022.101426,reviewed,Include,B09-L10,https://w3id.org/kgdse/report/B09-L10
+485,A Systematic Literature Review of reinforcement learning-based knowledge graph research,2023,10.1016/J.ESWA.2023.121880,reviewed,Exclude,B06-G11,https://w3id.org/kgdse/report/B06-G11
+486,Mining health knowledge graph for health risk prediction,2020,10.1007/S11280-020-00810-1,reviewed,Include,B24-AB07,https://w3id.org/kgdse/report/B24-AB07
+487,ClaimsKG: A Knowledge Graph of Fact-Checked Claims,2019,10.1007/978-3-030-30796-7_20,reviewed,Include,B02-I19-20,https://w3id.org/kgdse/report/B02-I19-20
+488,You CAN Teach an Old Dog New Tricks! On Training Knowledge Graph Embeddings,2020,(missing DOI),reviewed,Include,B14-Q31,https://w3id.org/kgdse/report/B14-Q31
+489,A novel technique using graph neural networks and relevance scoring to improve the performance of knowledge graph-based question answering systems,2024,10.1007/S10844-023-00839-4,reviewed,Include,B16-T04,https://w3id.org/kgdse/report/B16-T04
+490,IntelliGraphs: Datasets for Benchmarking Knowledge Graph Generation,2023,10.48550/ARXIV.2307.06698,reviewed,Include,B02-B11,https://w3id.org/kgdse/report/B02-B11
+491,Knowledge Graph Based Question-Answering System for Effective Case Law Analysis,2022,10.1007/978-981-16-6616-2_27,not retrieved (full text could not be found),,,
+492,Knowledge Graph Construction-Based Semantic Web Application for Ontology Development,2025,10.1109/ICICKE65317.2025.11136719,reviewed,Include,B09-L22,https://w3id.org/kgdse/report/B09-L22
+493,Knowledge graph and knowledge reasoning: A systematic review,2022,10.1016/J.JNLEST.2022.100159,reviewed,Exclude,B07-H17,https://w3id.org/kgdse/report/B07-H17
+494,Enhancing Knowledge Graph Construction Using Large Language Models,2023,10.48550/ARXIV.2305.04676,reviewed,Include,B08-J04,https://w3id.org/kgdse/report/B08-J04
+495,Knowledge Graph Completion via Complex Tensor Factorization,2017,(missing DOI),reviewed,Include,B12-O24,https://w3id.org/kgdse/report/B12-O24
+496,Knowledge graph validation by integrating LLMs and human-in-the-loop,2025,10.1016/J.IPM.2025.104145,reviewed,Include,B04-D20,https://w3id.org/kgdse/report/B04-D20
+497,Efficient Relational Context Perception for Knowledge Graph Completion,2024,10.48550/ARXIV.2501.00397,reviewed,Include,B11-N23,https://w3id.org/kgdse/report/B11-N23
+498,RPO-RAG: Aligning Small LLMs with Relation-aware Preference Optimization for Knowledge Graph Question Answering,2026,10.48550/ARXIV.2601.19225,reviewed,Include,B18-V26,https://w3id.org/kgdse/report/B18-V26
+499,MatKG: An autonomously generated knowledge graph in Material Science,2024,10.1038/S41597-024-03039-Z,reviewed,Include,B21-Y23,https://w3id.org/kgdse/report/B21-Y23
+500,Cognitive Weave: Synthesizing Abstracted Knowledge with a Spatio-Temporal Resonance Graph,2025,10.48550/ARXIV.2506.08098,reviewed,Include,B18-V02,https://w3id.org/kgdse/report/B18-V02
+501,Wikidata as a knowledge graph for the life sciences,2020,10.7554/ELIFE.52614,reviewed,Include,B21-Y29,https://w3id.org/kgdse/report/B21-Y29
+502,"Deep learning and knowledge graph for image/video captioning: A review of datasets, evaluation metrics, and methods",2023,10.1002/ENG2.12785,reviewed,Exclude,B07-H06,https://w3id.org/kgdse/report/B07-H06
+503,BioKG: A Knowledge Graph for Relational Learning On Biological Data,2020,10.1145/3340531.3412776,reviewed,Include,B10-M06,https://w3id.org/kgdse/report/B10-M06
+504,Reasoning Like Human: Hierarchical Reinforcement Learning for Knowledge Graph Reasoning,2020,10.24963/IJCAI.2020/267,reviewed,Include,B14-Q03,https://w3id.org/kgdse/report/B14-Q03
+505,GaussianPath: A Bayesian Multi-Hop Reasoning Framework for Knowledge Graph Reasoning,2021,10.1609/AAAI.V35I5.16565,reviewed,Include,B12-O02,https://w3id.org/kgdse/report/B12-O02
+506,XLore: a large-scale English-Chinese Bilingual knowledge graph,2013,(missing DOI),not retrieved (full text could not be found),,,
+507,Knowledge Graph and Text Jointly Embedding,2014,10.3115/V1/D14-1167,reviewed,Include,B10-M17,https://w3id.org/kgdse/report/B10-M17
+508,Challenges in Chinese knowledge graph construction,2015,10.1109/ICDEW.2015.7129545,reviewed,Exclude,B09-L07,https://w3id.org/kgdse/report/B09-L07
+509,Text-enhanced representation learning for knowledge graph,2016,(missing DOI),not retrieved (full text could not be found),,,
+510,Knowledge Graph Embedding: A Survey of Approaches and Applications,2017,10.1109/TKDE.2017.2754499,reviewed,Exclude,B07-H23,https://w3id.org/kgdse/report/B07-H23
+511,Information extraction and knowledge graph construction from geoscience literature,2018,10.1016/J.CAGEO.2017.12.007,reviewed,Include,B23-AA21,https://w3id.org/kgdse/report/B23-AA21
+512,RippleNet: Propagating User Preferences on the Knowledge Graph for Recommender Systems,2018,10.1145/3269206.3271739,reviewed,Include,B05-F20,https://w3id.org/kgdse/report/B05-F20
+513,Deep Reasoning with Knowledge Graph for Social Relationship Understanding,2018,10.24963/IJCAI.2018/142,reviewed,Include,B10-M09,https://w3id.org/kgdse/report/B10-M09
+514,AceKG: A Large-scale Knowledge Graph for Academic Data Mining,2018,10.1145/3269206.3269252,reviewed,Include,B20-X01,https://w3id.org/kgdse/report/B20-X01
+515,Leveraging Knowledge Graph Embeddings for Natural Language Question Answering,2019,10.1007/978-3-030-18576-3_39,not retrieved (full text could not be found),,,
+516,Geographic Knowledge Graph (GeoKG): A Formalized Geographic Knowledge Representation,2019,10.3390/IJGI8040184,not retrieved (full text could not be found),,,
+517,Knowledge Graph Convolutional Networks for Recommender Systems,2019,10.1145/3308558.3313417,not retrieved (full text could not be found),,,
+518,KGAT: Knowledge Graph Attention Network for Recommendation,2019,10.1145/3292500.3330989,reviewed,Include,B04-D11,https://w3id.org/kgdse/report/B04-D11
+519,CoKE: Contextualized Knowledge Graph Embedding.,2019,(missing DOI),reviewed,Include,B11-N13,https://w3id.org/kgdse/report/B11-N13
+520,ADRL: An attention-based deep reinforcement learning framework for knowledge graph reasoning,2020,10.1016/J.KNOSYS.2020.105910,reviewed,Include,B11-N01,https://w3id.org/kgdse/report/B11-N01
+521,GRL: Knowledge graph completion with GAN-based reinforcement learning,2020,10.1016/J.KNOSYS.2020.106421,reviewed,Include,B12-O09,https://w3id.org/kgdse/report/B12-O09
+522,"Richpedia: A Large-Scale, Comprehensive Multi-Modal Knowledge Graph",2020,10.1016/J.BDR.2020.100159,reviewed,Include,B19-W23,https://w3id.org/kgdse/report/B19-W23
+523,Construction of a knowledge graph for diabetes complications from expert-reviewed clinical evidences.,2020,10.1080/24699322.2020.1850866,reviewed,Include,B07-H01,https://w3id.org/kgdse/report/B07-H01
+524,Inductive Learning on Commonsense Knowledge Graph Completion,2021,10.1109/IJCNN52387.2021.9534355,reviewed,Include,B12-O17,https://w3id.org/kgdse/report/B12-O17
+525,A Survey on Knowledge Graph Embeddings for Link Prediction,2021,10.3390/SYM13030485,reviewed,Include,B06-G04,https://w3id.org/kgdse/report/B06-G04
+526,Structure-Augmented Text Representation Learning for Efficient Knowledge Graph Completion,2021,10.1145/3442381.3450043,reviewed,Include,B10-M28,https://w3id.org/kgdse/report/B10-M28
+527,Relational Message Passing for Knowledge Graph Completion,2021,10.1145/3447548.3467247,reviewed,Include,B10-M24,https://w3id.org/kgdse/report/B10-M24
+528,WikiGraphs: A Wikipedia Text - Knowledge Graph Paired Dataset,2021,10.18653/V1/2021.TEXTGRAPHS-1.7,reviewed,Include,B08-J26,https://w3id.org/kgdse/report/B08-J26
+529,Knowledge Graph Quality Control: A Survey,2021,10.1016/J.FMRE.2021.08.018,reviewed,Exclude,B07-H12,https://w3id.org/kgdse/report/B07-H12
+530,Benchmarking the Combinatorial Generalizability of Complex Query Answering on Knowledge Graphs,2021,(missing DOI),reviewed,Include,B01-S13,https://w3id.org/kgdse/report/B01-S13
+531,REFORM: Error-Aware Few-Shot Knowledge Graph Completion,2021,10.1145/3459637.3482470,reviewed,Include,B10-M23,https://w3id.org/kgdse/report/B10-M23
+532,A survey on the development status and application prospects of knowledge graph in smart grids,2021,10.1049/GTD2.12040,not retrieved (full text could not be found),,,
+533,Multi-concept Representation Learning for Knowledge Graph Completion,2022,10.1145/3533017,reviewed,Include,B13-P19,https://w3id.org/kgdse/report/B13-P19
+534,An Improved Knowledge Graph Question Answering System for English Teaching,2022,10.1155/2022/3401074,not retrieved (full text could not be found),,,
+535,Knowledge Graph Construction and Applications for Web Search and Beyond,2022,10.11922/SCIENCEDB.J00104.00052,reviewed,Include,B09-L20,https://w3id.org/kgdse/report/B09-L20
+536,Math-KG: Construction and Applications of Mathematical Knowledge Graph,2022,10.48550/ARXIV.2205.03772,reviewed,Include,B08-J11,https://w3id.org/kgdse/report/B08-J11
+537,Deep learning-based relation extraction and knowledge graph-based representation of construction safety requirements,2023,10.1016/J.AUTCON.2022.104696,reviewed,Include,B09-L14,https://w3id.org/kgdse/report/B09-L14
+538,Hic-KGQA: Improving multi-hop question answering over knowledge graph via hypergraph and inference chain,2023,10.1016/J.KNOSYS.2023.110810,reviewed,Include,B17-U11,https://w3id.org/kgdse/report/B17-U11
+539,"A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects",2023,10.48550/ARXIV.2308.02457,reviewed,Exclude,B06-G09,https://w3id.org/kgdse/report/B06-G09
+540,"Review, framework, and future perspectives of Geographic Knowledge Graph (GeoKG) quality assessment",2024,10.1080/10095020.2024.2403785,reviewed,Include,B08-J18,https://w3id.org/kgdse/report/B08-J18
+541,A Survey on Knowledge Graph Related Research in Smart City Domain,2024,10.1145/3672615,reviewed,Exclude,B06-G05,https://w3id.org/kgdse/report/B06-G05
+542,Knowledge Graph Driven Inference Testing for Question Answering Software,2024,10.1145/3597503.3639109,reviewed,Include,B17-U23,https://w3id.org/kgdse/report/B17-U23
+543,Construction of Cultural Heritage Knowledge Graph Based on Graph Attention Neural Network,2024,10.3390/APP14188231,reviewed,Include,B23-AA07,https://w3id.org/kgdse/report/B23-AA07
+544,MADE: Multicurvature Adaptive Embedding for Temporal Knowledge Graph Completion.,2024,10.1109/TCYB.2024.3392957,reviewed,Include,B19-W18,https://w3id.org/kgdse/report/B19-W18
+545,How to learn new knowledge: a multimodal contrastive learning framework for open-world knowledge graph completion,2025,10.1007/S10489-025-06642-8,reviewed,Include,B18-V09,https://w3id.org/kgdse/report/B18-V09
+546,DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS,2025,(missing DOI),reviewed,Include,B17-U12,https://w3id.org/kgdse/report/B17-U12
+547,Question answering system based on the combination of large language model and knowledge graph,2025,10.1007/S10489-025-06828-0,reviewed,Include,B18-V19,https://w3id.org/kgdse/report/B18-V19
+548,Segmentation Similarity Enhanced Semantic Related Entity Fusion for Multi-modal Knowledge Graph Completion,2025,10.1145/3726302.3730082,reviewed,Include,B20-X21,https://w3id.org/kgdse/report/B20-X21
+549,Construction and Application of a Multimodal Knowledge Graph for Social Media Opinion Analysis Based on Large Language Models,2025,10.1109/CAIBDA65784.2025.11182762,reviewed,Include,B19-W06,https://w3id.org/kgdse/report/B19-W06
+550,"Temporal Knowledge Graph Reasoning: A Survey of Representation Learning, Rule-based Learning, and Neural-Symbolic Hybrid Methods",2025,10.1109/DSC67331.2025.00019,reviewed,Exclude,B08-J23,https://w3id.org/kgdse/report/B08-J23
+551,Knowledge representation evolution: From knowledge graphs to knowledge augmentation,2026,10.3724/JTKE-20260001,not retrieved (full text could not be found),,,
+552,HFR-MKGC: Hierarchical Fusion Reasoning with MLLMs for Multi-modal Knowledge Graph Completion,2026,10.1609/AAAI.V40I18.38613,reviewed,Include,B19-W09,https://w3id.org/kgdse/report/B19-W09
+553,DomAgent: Leveraging Knowledge Graphs and Case-Based Reasoning for Domain-Specific Code Generation,2026,10.48550/ARXIV.2603.21430,reviewed,Include,B11-N19,https://w3id.org/kgdse/report/B11-N19
+554,PPENet: A prior-grounded progressive evidence network for interpretable knowledge graph completion,2026,10.1016/J.NEUCOM.2026.134981,reviewed,Include,B13-P28,https://w3id.org/kgdse/report/B13-P28
+555,Ontology-enhanced Subgraph Reasoning with Prompt Learning for Inductive Knowledge Graph Completion,2026,10.1016/J.ESWA.2026.131944,reviewed,Include,B09-L26,https://w3id.org/kgdse/report/B09-L26
+556,BanglaAutoKG: Automatic Bangla Knowledge Graph Construction with Semantic Neural Graph Filtering,2024,10.48550/ARXIV.2404.03528,reviewed,Include,B08-J03,https://w3id.org/kgdse/report/B08-J03
+557,Enhancing Knowledge Graph Completion with Retrieval-Augmented Generation Using Large Language Models,2024,10.1109/ICFTIC64248.2024.10912943,reviewed,Include,B17-U03,https://w3id.org/kgdse/report/B17-U03
+558,Enhancing Heterogeneous Knowledge Graph Completion with a Novel GAT-based Approach,2024,10.1145/3639472,reviewed,Include,B11-N26,https://w3id.org/kgdse/report/B11-N26
+559,Semantic-KG: Using Knowledge Graphs to Construct Benchmarks for Measuring Semantic Similarity,2025,10.48550/ARXIV.2511.19925,reviewed,Include,B02-B23,https://w3id.org/kgdse/report/B02-B23
+560,KICGPTv2: Large Language Model with Knowledge in Context for Knowledge Graph Completion,2026,10.1109/TKDE.2026.3674507,reviewed,Include,B12-O22,https://w3id.org/kgdse/report/B12-O22
+561,MindMap: Knowledge Graph Prompting Sparks Graph of Thoughts in Large Language Models,2023,10.48550/ARXIV.2308.09729,reviewed,Include,B03-C20,https://w3id.org/kgdse/report/B03-C20
+562,CLEAR-KGQA: Clarification-Enhanced Ambiguity Resolution for Knowledge Graph Question Answering,2025,10.48550/ARXIV.2504.09665,reviewed,Include,B16-T13,https://w3id.org/kgdse/report/B16-T13
+563,Multimodal Fusion Case-Based Reasoning for Open-World Knowledge Graph Completion,2026,10.1007/978-981-92-2856-0_29,not retrieved (full text could not be found),,,
+564,A Questions Answering System on Hadith Knowledge Graph,2022,10.5614/ITBJ.ICT.RES.APPL.2022.16.2.6,reviewed,Include,B03-C02,https://w3id.org/kgdse/report/B03-C02
+565,The knowledge graph as the default data model for learning on heterogeneous knowledge,2017,10.3233/DS-170007,not retrieved (full text could not be found),,,
+566,Bottom-up Anytime Discovery of Generalised Multimodal Graph Patterns for Knowledge Graphs,2024,10.48550/ARXIV.2410.05839,reviewed,Include,B19-W03,https://w3id.org/kgdse/report/B19-W03
+567,Automatic Knowledge Graph Construction: A Report on the 2019 ICDM/ICBK Contest,2019,10.1109/ICDM.2019.00204,reviewed,Include,B09-L05,https://w3id.org/kgdse/report/B09-L05
+568,Spatiotemporal features based geographical knowledge graph construction,2020,10.1360/SSI-2019-0269,not retrieved (full text could not be found),,,
+569,"Medical Knowledge Graph: Data Sources, Construction, Reasoning, and Applications",2023,10.26599/BDMA.2022.9020021,reviewed,Exclude,B24-AB05,https://w3id.org/kgdse/report/B24-AB05
+570,Zero-shot medical image classification via large multimodal models and knowledge graphs-driven processing.,2025,10.1016/J.YMETH.2025.09.006,reviewed,Include,B24-AB32,https://w3id.org/kgdse/report/B24-AB32
+571,"A survey on knowledge graph-augmented large language model reasoning: theoretical challenges, technical pathways, and evolutionary logic",2026,10.1007/S10115-026-02880-5,reviewed,Exclude,B06-G16,https://w3id.org/kgdse/report/B06-G16
+572,VISPATH: Visual-Intent-Guided Path Reasoning for Multimodal Knowledge Graph Question Answering,2026,10.48550/ARXIV.2609.20843,reviewed,Include,B19-W30,https://w3id.org/kgdse/report/B19-W30
+573,Maintenance planning recommendation of complex industrial equipment based on knowledge graph and graph neural network,2023,10.1016/J.RESS.2022.109068,reviewed,Include,B23-AA29,https://w3id.org/kgdse/report/B23-AA29
+574,Reinforcement Knowledge Graph Reasoning for Explainable Recommendation,2019,10.1145/3331184.3331203,reviewed,Include,B14-Q07,https://w3id.org/kgdse/report/B14-Q07
+575,When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation,2025,10.48550/ARXIV.2506.05690,reviewed,Include,B18-V32,https://w3id.org/kgdse/report/B18-V32
+576,TransA: An Adaptive Approach for Knowledge Graph Embedding,2015,(missing DOI),reviewed,Include,B14-Q27,https://w3id.org/kgdse/report/B14-Q27
+577,TransG : A Generative Model for Knowledge Graph Embedding,2016,10.18653/V1/P16-1219,reviewed,Include,B14-Q28,https://w3id.org/kgdse/report/B14-Q28
+578,Knowledge graph-based manufacturing process planning: A state-of-the-art review,2023,10.1016/J.JMSY.2023.08.006,reviewed,Exclude,B07-H20,https://w3id.org/kgdse/report/B07-H20
+579,One Subgraph for All: Efficient Reasoning on Opening Subgraphs for Inductive Knowledge Graph Completion,2024,10.48550/ARXIV.2404.15807,reviewed,Include,B13-P24,https://w3id.org/kgdse/report/B13-P24
+580,Knowledge graph representation with jointly structural and textual encoding,2017,10.24963/IJCAI.2017/183,reviewed,Include,B04-D19,https://w3id.org/kgdse/report/B04-D19
+581,Building a PubMed knowledge graph.,2020,10.1038/S41597-020-0543-2,reviewed,Include,B02-B07,https://w3id.org/kgdse/report/B02-B07
+582,Temporal Knowledge Graph Reasoning with Historical Contrastive Learning,2023,10.1609/AAAI.V37I4.25601,reviewed,Include,B24-AB22,https://w3id.org/kgdse/report/B24-AB22
+583,Pre-trained Language Model with Prompts for Temporal Knowledge Graph Completion,2023,10.48550/ARXIV.2305.07912,reviewed,Include,B20-X16,https://w3id.org/kgdse/report/B20-X16
+584,GraphWalker: Agentic Knowledge Graph Question Answering via Synthetic Trajectory Curriculum,2026,10.48550/ARXIV.2603.28533,reviewed,Include,B16-T20,https://w3id.org/kgdse/report/B16-T20
+585,Knowledge Graph Quality Management: A Comprehensive Survey,2023,10.1109/TKDE.2022.3150080,reviewed,Exclude,B07-H24,https://w3id.org/kgdse/report/B07-H24
+586,HSAE: Hierarchical Structure Augment Embedding for Various Knowledge Graph Completion,2025,10.1016/J.KNOSYS.2025.114320,reviewed,Include,B12-O13,https://w3id.org/kgdse/report/B12-O13
+587,A benchmark dataset with Knowledge Graph generation for Industry 4.0 production lines,2023,10.3233/SW-233431,reviewed,Include,B01-S04,https://w3id.org/kgdse/report/B01-S04
+588,A retrospective of knowledge graphs,2018,10.1007/S11704-016-5228-9,reviewed,Exclude,B03-C24,https://w3id.org/kgdse/report/B03-C24
+589,Knowledge Graph Contrastive Learning for Recommendation,2022,10.1145/3477495.3532009,reviewed,Include,B04-D14,https://w3id.org/kgdse/report/B04-D14
+590,LMKG: A large-scale and multi-source medical knowledge graph for intelligent medicine applications,2023,10.1016/J.KNOSYS.2023.111323,reviewed,Include,B21-Y22,https://w3id.org/kgdse/report/B21-Y22
+591,A review on the reliability of knowledge graph: from a knowledge representation learning perspective,2024,10.1007/S11280-024-01316-W,reviewed,Exclude,B05-F08,https://w3id.org/kgdse/report/B05-F08
+592,Knowledge Graph and Large Language Model Co-learning via Structure-oriented Retrieval Augmented Generation.,2024,(missing DOI),reviewed,Exclude,B17-U22,https://w3id.org/kgdse/report/B17-U22
+593,Graphusion: A RAG Framework for Scientific Knowledge Graph Construction with a Global Perspective,2025,10.1145/3701716.3717821,reviewed,Include,B21-Y18,https://w3id.org/kgdse/report/B21-Y18
+594,DSRAG: A Domain-Specific Retrieval Framework Based on Document-derived Multimodal Knowledge Graph,2025,10.48550/ARXIV.2509.10467,reviewed,Include,B19-W07,https://w3id.org/kgdse/report/B19-W07
+595,"Challenges, techniques, and trends of simple knowledge graph question answering: A survey",2021,10.3390/INFO12070271,reviewed,Exclude,B06-G25,https://w3id.org/kgdse/report/B06-G25
+596,KG-BERT: BERT for Knowledge Graph Completion,2019,(missing DOI),reviewed,Include,B12-O20,https://w3id.org/kgdse/report/B12-O20
+597,Exploring Large Language Models for Knowledge Graph Completion,2023,10.48550/ARXIV.2308.13916,reviewed,Include,B10-M11,https://w3id.org/kgdse/report/B10-M11
+598,Generate-on-Graph: Treat LLM as both Agent and KG for Incomplete Knowledge Graph Question Answering,2024,10.18653/V1/2024.EMNLP-MAIN.1023,reviewed,Include,B16-T19,https://w3id.org/kgdse/report/B16-T19
+599,Learning Efficient and Generalizable Graph Retriever for Knowledge-Graph Question Answering,2025,10.48550/ARXIV.2506.09645,reviewed,Include,B17-U26,https://w3id.org/kgdse/report/B17-U26
+600,LEGO: Latent Execution-Guided Reasoning for Multi-Hop Question Answering on Knowledge Graphs,2021,(missing DOI),reviewed,Include,B17-U27,https://w3id.org/kgdse/report/B17-U27
+601,"QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question
+  Answering",2021,10.48550/ARXIV.2104.06378,reviewed,Include,B18-V18,https://w3id.org/kgdse/report/B18-V18
+602,A Comprehensive Survey of Graph Neural Networks for Knowledge Graphs,2022,10.1109/ACCESS.2022.3191784,reviewed,Exclude,B05-F13,https://w3id.org/kgdse/report/B05-F13
+603,Generative Knowledge Graph Construction: A Review,2022,10.48550/ARXIV.2210.12714,reviewed,Exclude,B07-H08,https://w3id.org/kgdse/report/B07-H08
+604,SuKE: Structural Knowledge Extractor Enhances Large Language Model for Knowledge Graph Completion,2025,10.1016/J.ESWA.2025.129199,reviewed,Include,B14-Q25,https://w3id.org/kgdse/report/B14-Q25
+605,Question Answering System Based on Knowledge Graph in Traditional Chinese Medicine Diagnosis and Treatment of Viral Hepatitis B,2022,10.1155/2022/7139904,reviewed,Include,B24-AB02,https://w3id.org/kgdse/report/B24-AB02
+606,Knowledge graph-enhanced molecular contrastive learning with functional prompt,2023,10.1038/S42256-023-00654-0,reviewed,Include,B04-D21,https://w3id.org/kgdse/report/B04-D21
+607,A Compact Vulnerability Knowledge Graph for Risk Assessment,2024,10.1145/3671005,reviewed,Include,B02-B02,https://w3id.org/kgdse/report/B02-B02
+608,Automating the expansion of a knowledge graph,2020,10.1016/J.ESWA.2019.112965,reviewed,Include,B03-C10,https://w3id.org/kgdse/report/B03-C10
+609,A relationship extraction method for domain knowledge graph construction,2020,10.1007/S11280-019-00765-Y,reviewed,Include,B08-J01,https://w3id.org/kgdse/report/B08-J01
+610,JAKET: Joint Pre-training of Knowledge Graph and Language Understanding,2021,10.1609/AAAI.V36I10.21417,reviewed,Include,B02-B12,https://w3id.org/kgdse/report/B02-B12
+611,CompleQA: Benchmarking the Impacts of Knowledge Graph Completion Methods on Question Answering,2023,10.18653/V1/2023.FINDINGS-EMNLP.849,reviewed,Include,B01-S17,https://w3id.org/kgdse/report/B01-S17
+612,NSAP: Neuro-Symbolic Adaptive Propagation for Knowledge Graph Completion,2026,10.1016/J.INFFUS.2026.104737,reviewed,Include,B13-P23,https://w3id.org/kgdse/report/B13-P23
+613,Knowledge graph-based intelligent question answering system for ancient Chinese costume heritage,2025,10.1038/S40494-025-01776-X,reviewed,Include,B23-AA25,https://w3id.org/kgdse/report/B23-AA25
+614,mKG-RAG: Multimodal Knowledge Graph-Enhanced RAG for Visual Question Answering,2025,10.48550/ARXIV.2508.05318,reviewed,Include,B20-X07,https://w3id.org/kgdse/report/B20-X07
+615,MissionGNN: Hierarchical Multimodal GNN-based Weakly Supervised Video Anomaly Recognition with Mission-Specific Knowledge Graph Generation,2024,10.48550/ARXIV.2406.18815,reviewed,Include,B19-W21,https://w3id.org/kgdse/report/B19-W21
+616,A Review of Knowledge Graph Completion,2022,10.3390/INFO13080396,reviewed,Exclude,B05-F06,https://w3id.org/kgdse/report/B05-F06
+617,Toward better drug discovery with knowledge graph.,2022,10.1016/J.SBI.2021.09.003,reviewed,Exclude,B24-AB24,https://w3id.org/kgdse/report/B24-AB24
+618,Logical Rule-Based Knowledge Graph Reasoning: A Comprehensive Survey,2023,10.3390/MATH11214486,reviewed,Exclude,B08-J10,https://w3id.org/kgdse/report/B08-J10
+619,Aligning the Representation of Knowledge Graph and Large Language Model for Causal Question Answering,2024,10.1109/BIGDATA62323.2024.10825744,reviewed,Include,B16-T05,https://w3id.org/kgdse/report/B16-T05
+620,MLSFF: Multi-level structural features fusion for multi-modal knowledge graph completion.,2023,10.3934/MBE.2023630,reviewed,Include,B20-X08,https://w3id.org/kgdse/report/B20-X08
+621,Variational Reasoning for Question Answering with Knowledge Graph,2018,(missing DOI),reviewed,Include,B16-T30,https://w3id.org/kgdse/report/B16-T30
+622,Knowledge Graph Embedding with Hierarchical Relation Structure,2018,10.18653/V1/D18-1358,reviewed,Include,B12-O30,https://w3id.org/kgdse/report/B12-O30
+623,Quaternion Knowledge Graph Embeddings,2019,(missing DOI),reviewed,Include,B13-P30,https://w3id.org/kgdse/report/B13-P30
+624,Iteratively Learning Embeddings and Rules for Knowledge Graph Reasoning,2019,10.1145/3308558.3313612,reviewed,Include,B10-M14,https://w3id.org/kgdse/report/B10-M14
+625,ASER: A Large-scale Eventuality Knowledge Graph,2020,10.1145/3366423.3380107,reviewed,Include,B02-B05,https://w3id.org/kgdse/report/B02-B05
+626,When Radiology Report Generation Meets Knowledge Graph,2020,10.1609/AAAI.V34I07.6989,reviewed,Include,B05-F25,https://w3id.org/kgdse/report/B05-F25
+627,AutoSF: Searching Scoring Functions for Knowledge Graph Embedding,2020,10.1109/ICDE48307.2020.00044,reviewed,Include,B11-N07,https://w3id.org/kgdse/report/B11-N07
+628,Learning Hierarchy-Aware Knowledge Graph Embeddings for Link Prediction,2020,10.1609/AAAI.V34I03.5701,reviewed,Include,B13-P12,https://w3id.org/kgdse/report/B13-P12
+629,Knowledge graphs completion via probabilistic reasoning,2020,10.1016/J.INS.2020.02.016,reviewed,Include,B13-P07,https://w3id.org/kgdse/report/B13-P07
+630,Relational Graph Neural Network with Hierarchical Attention for Knowledge Graph Completion,2020,10.1609/AAAI.V34I05.6508,reviewed,Include,B14-Q08,https://w3id.org/kgdse/report/B14-Q08
+631,Drug Repurposing for Parkinson’s Disease by Integrating Knowledge Graph Completion Model and Knowledge Fusion of Medical Literature,2021,10.3390/FI13010014,reviewed,Include,B23-AA13,https://w3id.org/kgdse/report/B23-AA13
+632,"Neural, symbolic and neural-symbolic reasoning on knowledge graphs",2021,10.1016/J.AIOPEN.2021.03.001,reviewed,Exclude,B13-P22,https://w3id.org/kgdse/report/B13-P22
+633,"Geoscience Knowledge Graph (GeoKG): Development, construction and challenges",2022,10.1111/TGIS.12985,not retrieved (full text could not be found),,,
+634,"Knowledge Graph Reasoning with Logics and Embeddings: Survey and
+  Perspective",2022,(missing DOI),reviewed,Exclude,B07-H13,https://w3id.org/kgdse/report/B07-H13
+635,SKG-Learning: a deep learning model for sentiment knowledge graph construction in social networks,2022,10.1007/S00521-022-07028-4,reviewed,Include,B09-L32,https://w3id.org/kgdse/report/B09-L32
+636,"Reasoning Through Memorization: Nearest Neighbor Knowledge Graph
+  Embeddings",2022,10.48550/ARXIV.2201.05575,reviewed,Include,B14-Q04,https://w3id.org/kgdse/report/B14-Q04
+637,Rethinking Graph Convolutional Networks in Knowledge Graph Completion,2022,10.1145/3485447.3511923,reviewed,Include,B14-Q11,https://w3id.org/kgdse/report/B14-Q11
+638,Knowledge Graph Reasoning with Relational Digraph,2022,10.1145/3485447.3512008,reviewed,Include,B13-P04,https://w3id.org/kgdse/report/B13-P04
+639,Learning Long- and Short-term Representations for Temporal Knowledge Graph Reasoning,2023,10.1145/3543507.3583242,reviewed,Include,B19-W16,https://w3id.org/kgdse/report/B19-W16
+640,Making Large Language Models Perform Better in Knowledge Graph Completion,2023,10.48550/ARXIV.2310.06671,reviewed,Include,B13-P14,https://w3id.org/kgdse/report/B13-P14
+641,Meta-path reasoning of knowledge graph for commonsense question answering,2023,10.1007/S11704-022-2336-6,reviewed,Include,B17-U30,https://w3id.org/kgdse/report/B17-U30
+642,Temporal Knowledge Graph Informer Network for Remaining Useful Life Prediction,2023,10.1109/TIM.2023.3309395,reviewed,Include,B20-X27,https://w3id.org/kgdse/report/B20-X27
+643,Graph attention network with dynamic representation of relations for knowledge graph completion,2023,10.1016/J.ESWA.2023.119616,reviewed,Include,B12-O07,https://w3id.org/kgdse/report/B12-O07
+644,SAKA: an intelligent platform for semi-automated knowledge graph construction and application,2023,10.1007/S11761-023-00371-X,reviewed,Include,B09-L31,https://w3id.org/kgdse/report/B09-L31
+645,A Graph-Based Keyword Extraction Method for Academic Literature Knowledge Graph Construction,2024,10.3390/MATH12091349,reviewed,Include,B21-Y01,https://w3id.org/kgdse/report/B21-Y01
+646,Start from Zero: Triple Set Prediction for Automatic Knowledge Graph Completion,2024,10.1109/TKDE.2024.3399832,reviewed,Include,B14-Q24,https://w3id.org/kgdse/report/B14-Q24
+647,Question-Directed Reasoning With Relation-Aware Graph Attention Network for Complex Question Answering Over Knowledge Graph,2024,10.1109/TASLP.2024.3375631,reviewed,Include,B18-V21,https://w3id.org/kgdse/report/B18-V21
+648,A survey on temporal knowledge graph embedding: Models and applications,2024,10.1016/J.KNOSYS.2024.112454,reviewed,Exclude,B06-G17,https://w3id.org/kgdse/report/B06-G17
+649,Logical Reasoning with Relation Network for Inductive Knowledge Graph Completion,2024,10.48550/ARXIV.2406.01140,reviewed,Include,B10-M19,https://w3id.org/kgdse/report/B10-M19
+650,Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models,2024,10.3390/ELECTRONICS13071395,reviewed,Include,B24-AB27,https://w3id.org/kgdse/report/B24-AB27
+651,Question-guided Knowledge Graph Re-scoring and Injection for Knowledge Graph Question Answering,2024,10.48550/ARXIV.2410.01401,reviewed,Include,B18-V22,https://w3id.org/kgdse/report/B18-V22
+652,A GAIL Fine-Tuned LLM Enhanced Framework for Low-Resource Knowledge Graph Question Answering,2024,10.1145/3627673.3679753,reviewed,Include,B16-T01,https://w3id.org/kgdse/report/B16-T01
+653,"Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",2024,10.48550/ARXIV.2404.03868,reviewed,Include,B08-J05,https://w3id.org/kgdse/report/B08-J05
+654,Unleashing the Power of Imbalanced Modality Information for Multi-modal Knowledge Graph Completion,2024,10.48550/ARXIV.2402.15444,reviewed,Include,B24-AB29,https://w3id.org/kgdse/report/B24-AB29
+655,Temporal Knowledge Graph Reasoning With Dynamic Memory Enhancement,2024,10.1109/TKDE.2024.3390683,reviewed,Include,B20-X28,https://w3id.org/kgdse/report/B20-X28
+656,A review of recommender systems based on knowledge graph embedding,2024,10.1016/J.ESWA.2024.123876,reviewed,Exclude,B05-F07,https://w3id.org/kgdse/report/B05-F07
+657,MM-AttacKG: A Multimodal Approach to Attack Graph Construction with Large Language Models,2025,10.48550/ARXIV.2506.16968,reviewed,Include,B18-V10,https://w3id.org/kgdse/report/B18-V10
+658,RAKG:Document-level Retrieval Augmented Knowledge Graph Construction,2025,10.48550/ARXIV.2504.09823,reviewed,Include,B16-T27,https://w3id.org/kgdse/report/B16-T27
+659,Analogical Reasoning Enhanced Knowledge Graph Completion,2025,10.1007/978-981-95-0017-8_36,reviewed,Include,B11-N04,https://w3id.org/kgdse/report/B11-N04
+660,Knowledge Graph-Infused Fine-Tuning for Structured Reasoning in Large Language Models,2025,10.1109/IOTAIMA66468.2025.11212725,reviewed,Include,B13-P09,https://w3id.org/kgdse/report/B13-P09
+661,DuAK: Reinforcement Learning-Based Knowledge Graph Reasoning for Steel Surface Defect Detection,2025,10.1109/TASE.2023.3307588,reviewed,Include,B11-N21,https://w3id.org/kgdse/report/B11-N21
+662,Diagnosing and Addressing Pitfalls in KG-RAG Datasets: Toward More Reliable Benchmarking,2025,10.48550/ARXIV.2505.23495,reviewed,Include,B01-S20,https://w3id.org/kgdse/report/B01-S20
+663,GKG-LLM: A unified framework for generalized knowledge graph construction,2025,10.1016/J.INFFUS.2025.103956,reviewed,Include,B09-L18,https://w3id.org/kgdse/report/B09-L18
+664,MedKGent: A Large Language Model Agent Framework for Constructing Temporally Evolving Medical Knowledge Graph,2025,10.48550/ARXIV.2508.12393,reviewed,Include,B24-AB06,https://w3id.org/kgdse/report/B24-AB06
+665,Diabetes question answering method based on knowledge graph and large language model,2026,10.1007/S44163-026-02078-2,reviewed,Include,B17-U01,https://w3id.org/kgdse/report/B17-U01
+666,Modality and semantic alignments based neighborhood node retrieval for multimodal knowledge graph completion,2026,10.1007/S00530-025-02164-Y,reviewed,Include,B20-X09,https://w3id.org/kgdse/report/B20-X09
+667,A context-aware temporal knowledge graph completion method based on logical paths,2026,10.1016/J.NEUCOM.2026.133049,reviewed,Include,B19-W01,https://w3id.org/kgdse/report/B19-W01
+668,MKGR: Multimodal Knowledge-Graph Representation Learning for Cold-Start Protein-Protein Interaction Prediction,2026,10.48550/ARXIV.2607.01627,reviewed,Include,B20-X06,https://w3id.org/kgdse/report/B20-X06
+669,Construction and application research of knowledge graph in aviation risk field,2018,10.1051/MATECCONF/201815105003,reviewed,Include,B23-AA06,https://w3id.org/kgdse/report/B23-AA06
+670,Architecture of Knowledge Graph Construction Techniques,2018,(missing DOI),reviewed,Exclude,B09-L04,https://w3id.org/kgdse/report/B09-L04
+671,Research on Information Extraction of Technical Documents and Construction of Domain Knowledge Graph,2020,10.1109/ACCESS.2020.3024070,reviewed,Include,B09-L30,https://w3id.org/kgdse/report/B09-L30
+672,A survey on cybersecurity knowledge graph construction,2023,10.1016/J.COSE.2023.103524,reviewed,Exclude,B06-G14,https://w3id.org/kgdse/report/B06-G14
+673,KG-CoT: Chain-of-Thought Prompting of Large Language Models over Knowledge Graphs for Knowledge-Aware Question Answering,2024,10.24963/IJCAI.2024/734,reviewed,Include,B17-U18,https://w3id.org/kgdse/report/B17-U18
+674,MDKAG: Retrieval-Augmented Educational QA Powered by a Multimodal Disciplinary Knowledge Graph,2025,10.3390/APP15169095,reviewed,Include,B24-AB04,https://w3id.org/kgdse/report/B24-AB04
+675,A Review of Foundation Models for Multi-Task Agricultural Question Answering,2025,10.32604/CMC.2025.074409,reviewed,Exclude,B05-F04,https://w3id.org/kgdse/report/B05-F04
+676,Rethinking Continual Knowledge Graph Embedding: Benchmarks and Analysis,2025,10.1145/3726302.3730073,reviewed,Include,B02-B21,https://w3id.org/kgdse/report/B02-B21
+677,PharmKG: a dedicated knowledge graph benchmark for bomedical data mining.,2020,10.1093/BIB/BBAA344,reviewed,Include,B02-B19,https://w3id.org/kgdse/report/B02-B19
+678,TCMKG: A Deep Learning Based Traditional Chinese Medicine Knowledge Graph Platform,2020,10.1109/ICBK50248.2020.00084,reviewed,Include,B24-AB21,https://w3id.org/kgdse/report/B24-AB21
+679,DGL-KE: Training Knowledge Graph Embeddings at Scale,2020,10.1145/3397271.3401172,reviewed,Include,B11-N17,https://w3id.org/kgdse/report/B11-N17
+680,Multi-Hop Knowledge Graph Reasoning in Few-Shot Scenarios,2024,10.1109/TKDE.2023.3304665,reviewed,Include,B13-P21,https://w3id.org/kgdse/report/B13-P21
+681,Automating construction contract review using knowledge graph-enhanced large language models,2025,10.1016/J.AUTCON.2025.106179,reviewed,Include,B09-L06,https://w3id.org/kgdse/report/B09-L06
+682,A Comprehensive Survey on Automatic Knowledge Graph Construction,2023,10.48550/ARXIV.2302.05019,reviewed,Exclude,B05-F02,https://w3id.org/kgdse/report/B05-F02
+683,Research on Construction and Application of TCM Knowledge Graph Based on Ancient Chinese Texts,2019,10.1145/3358695.3360938,reviewed,Include,B09-L29,https://w3id.org/kgdse/report/B09-L29
+684,Geoscience knowledge graph in the big data era,2021,10.1007/S11430-020-9750-4,reviewed,Exclude,B23-AA17,https://w3id.org/kgdse/report/B23-AA17
+685,Improving Zero-Shot Cross-lingual Transfer for Multilingual Question Answering over Knowledge Graph,2021,10.18653/V1/2021.NAACL-MAIN.465,reviewed,Include,B16-T21,https://w3id.org/kgdse/report/B16-T21
+686,Ontology Reshaping for Knowledge Graph Construction: Applied on Bosch Welding Case,2022,10.1007/978-3-031-19433-7_44,reviewed,Include,B09-I22-44,https://w3id.org/kgdse/report/B09-I22-44
+687,Marie and BERT—A Knowledge Graph Embedding Based Question Answering System for Chemistry,2023,10.1021/ACSOMEGA.3C05114,reviewed,Include,B17-U29,https://w3id.org/kgdse/report/B17-U29
+688,What Breaks Knowledge Graph based RAG? Benchmarking and Empirical Insights into Reasoning under Incomplete Knowledge,2026,10.18653/V1/2026.EACL-LONG.114,reviewed,Include,B02-B25,https://w3id.org/kgdse/report/B02-B25
+689,Entity Alignment for Multimodal Temporal Knowledge Graph,2026,10.1007/978-3-032-19108-3_29,not retrieved (full text could not be found),,,
+690,Intelligent Learning for Knowledge Graph towards Geological Data,2017,10.1155/2017/5072427,not retrieved (full text could not be found),,,
+691,Representation Learning with Ordered Relation Paths for Knowledge Graph Completion,2019,10.18653/V1/D19-1268,reviewed,Include,B14-Q10,https://w3id.org/kgdse/report/B14-Q10
+692,Multi-Modal Knowledge Graph Construction and Application: A Survey,2022,10.1109/TKDE.2022.3224228,reviewed,Exclude,B08-J13,https://w3id.org/kgdse/report/B08-J13
+693,LLMs for Knowledge Graph Construction and Reasoning: Recent Capabilities and Future Opportunities,2023,10.48550/ARXIV.2305.13168,reviewed,Include,B08-J09,https://w3id.org/kgdse/report/B08-J09
+694,Graph Structure Enhanced Pre-Training Language Model for Knowledge Graph Completion,2024,10.1109/TETCI.2024.3372442,reviewed,Include,B12-O08,https://w3id.org/kgdse/report/B12-O08
+695,A survey: knowledge graph entity alignment research based on graph embedding,2024,10.1007/S10462-024-10866-4,reviewed,Exclude,B06-G12,https://w3id.org/kgdse/report/B06-G12
+696,Enhancing Large Language Models with Knowledge Graphs for Robust Question Answering,2024,10.1109/ICPADS63350.2024.00042,reviewed,Include,B17-U04,https://w3id.org/kgdse/report/B17-U04
+697,RTA: A reinforcement learning-based temporal knowledge graph question answering model,2024,10.1016/J.NEUCOM.2024.128994,reviewed,Include,B20-X20,https://w3id.org/kgdse/report/B20-X20
+698,Knowledge Graph-Guided Retrieval Augmented Generation,2025,10.48550/ARXIV.2502.06864,reviewed,Include,B16-T23,https://w3id.org/kgdse/report/B16-T23
+699,Knowledge Reasoning Language Model: Unifying Knowledge and Language for Inductive Knowledge Graph Reasoning,2025,10.48550/ARXIV.2510.13909,reviewed,Include,B13-P08,https://w3id.org/kgdse/report/B13-P08
+700,Research and implementation of intelligent question answering system based on knowledge Graph of traditional Chinese medicine,2020,10.23919/CCC50068.2020.9189518,reviewed,Include,B24-AB19,https://w3id.org/kgdse/report/B24-AB19

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added `provenance/researchrabbit_reconciliation.csv`: the 700 ResearchRabbit records (702 rows: two records
+  were assessed as two reports each) with duplicate, not-retrieved or assessed status, decision and report IRI.
+
 ## 0.1.0 (December 2026)
 
 First release, archived on Zenodo: https://doi.org/10.5281/zenodo.25082575

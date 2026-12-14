@@ -29,6 +29,8 @@ kgdse.ttl              the graph
 model/                 kgdse-vocab.ttl (the kd: vocabulary), kgdse-shapes.ttl (SHACL), competency_questions.txt
 queries/               cq1.rq ... cq8.rq, the competency queries
 scripts/               validate.py, run_queries.py, build_site.py, export.py
+provenance/            researchrabbit_reconciliation.csv: each of the 700 ResearchRabbit records with its
+                       screening status and, if assessed, its report in the graph
 site/                  website source (plain HTML, CSS and JavaScript; no tracking; the Query page runs SPARQL
                        in the browser with Oxigraph, vendored in site/vendor/oxigraph/, MIT OR Apache-2.0)
 .github/workflows/     pages.yml: validates the graph and publishes the website on every push to main
